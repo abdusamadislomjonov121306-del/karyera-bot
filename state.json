@@ -1,6 +1,6 @@
 {
- "last_id": 138022,
- "offset": 596550733,
+ "last_id": 138104,
+ "offset": 596550738,
  "posts": {
   "116336": {
    "msg_id": 165,
@@ -15559,6 +15559,124 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "138079": {
+   "msg_id": 1097,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 MAKTABGACHA TA'LIM TASHKILOTI MUSIQA RAHBARI\n\n🏢 \"Namangan Shahar Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 39-Sonli Umumiy Tipdagi Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Namangan shahar\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam\n\n📞 Bog'lanish: 40905872170113\n+998882522064\n\n🗓 E'lon sanasi: 30.11.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 44,
+     "type": "bold"
+    },
+    {
+     "offset": 441,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 485,
+     "length": 36,
+     "type": "bold"
+    },
+    {
+     "offset": 521,
+     "length": 30,
+     "type": "url"
+    },
+    {
+     "offset": 521,
+     "length": 30,
+     "type": "bold"
+    }
+   ],
+   "v": {
+    "id": 138079,
+    "url": "https://osonish.uz/vacancies/138079",
+    "kasb": "Maktabgacha ta'lim tashkiloti musiqa rahbari",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2",
+    "education": "Oliy bakalavr",
+    "gender": "Ayol",
+    "address": "Namangan shahar Zarafshon MFY",
+    "title": "Maktabgacha ta'lim tashkiloti musiqa rahbari",
+    "org": "\"namangan Shahar Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 39-Sonli Umumiy Tipdagi Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi",
+    "district": "Namangan shahar",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "40905872170113",
+    "hr_phone": "+998 88 252 20 64",
+    "date": "30.11.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "138082": {
+   "msg_id": 1098,
+   "status": "posted",
+   "variant": 0,
+   "caption": "🎓 BOLALAR PSIXOLOGI\n\n🏢 \"Namangan Shahar Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 39-Sonli Umumiy Tipdagi Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Namangan shahar\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam, 08:00–12:00\n\n📞 Bog'lanish: 40905872170113\n+998882522064\n\n🗓 E'lon sanasi: 30.11.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 17,
+     "type": "bold"
+    },
+    {
+     "offset": 399,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 443,
+     "length": 36,
+     "type": "bold"
+    },
+    {
+     "offset": 479,
+     "length": 30,
+     "type": "url"
+    },
+    {
+     "offset": 479,
+     "length": 30,
+     "type": "bold"
+    }
+   ],
+   "v": {
+    "id": 138082,
+    "url": "https://osonish.uz/vacancies/138082",
+    "kasb": "Bolalar psixologi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2, 08:00 - 12:00",
+    "education": "Oliy bakalavr",
+    "gender": "Ayol",
+    "address": "Namangan shahar Zarafshon MFY",
+    "title": "Bolalar psixologi",
+    "org": "\"namangan Shahar Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 39-Sonli Umumiy Tipdagi Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi",
+    "district": "Namangan shahar",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "40905872170113",
+    "hr_phone": "+998 88 252 20 64",
+    "date": "30.11.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -15600,11 +15718,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "30.11.2026 14:57",
-  "scanned": 0,
-  "sent": 0,
+  "time": "30.11.2026 15:03",
+  "scanned": 31,
+  "sent": 2,
   "errors": 0,
-  "total_sent": 293
+  "total_sent": 295
  },
  "fails": {},
  "retry": {},
