@@ -1,5 +1,5 @@
 {
- "last_id": 137956,
+ "last_id": 138022,
  "offset": 596550733,
  "posts": {
   "116336": {
@@ -15451,6 +15451,114 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "137982": {
+   "msg_id": 1095,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 BOLALAR BOG'CHASI (YASLI-BOG'CHA) TARBIYACHISI\n\n🏢 Ismatullayev Murodilloxon Mutalibxon O'g'li Yatt\n\n📍 Namangan viloyati, Kosonsoy tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: O'rta-maxsus\n\n⏳ Tajriba: 1–3 yil\n\n💰 Maosh: 1 500 000 dan 3 800 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam, 08:00–07:00\n\n📞 Bog'lanish: ISMATULLAYEV MURODXON\n+998941005242\n\n🗓 E'lon sanasi: 30.11.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 46,
+     "type": "bold"
+    },
+    {
+     "offset": 395,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 443,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 476,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 137982,
+    "url": "https://osonish.uz/vacancies/137982",
+    "kasb": "Bolalar bog'chasi (yasli-bog'cha) tarbiyachisi",
+    "slots": 1,
+    "experience": "1-3 yil",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2, 08:00 - 07:00",
+    "education": "O'rta-maxsus",
+    "gender": "Ayol",
+    "address": "Наманганская область, Касансайский район, махаллинский сход граждан Навбахор-1",
+    "title": "Bolalar bog'chasi (yasli-bog'cha) tarbiyachisi",
+    "org": "Ismatullayev Murodilloxon Mutalibxon O'g'li Yatt",
+    "district": "Kosonsoy tumani",
+    "salary": "1 500 000 dan 3 800 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Ismatullayev Murodxon",
+    "hr_phone": "+998 94 100 52 42",
+    "date": "30.11.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "138022": {
+   "msg_id": 1096,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 KIYIM TIKUVCHI (CHEVAR)\n\n🏢 Kosonsoy Ta'mirlash Zavodi Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Kosonsoy tumani\n\n👥 Bo'sh o'rinlar: 2 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: 1–3 yil\n\n💰 Maosh: 1 500 000 dan 2 000 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam\n\n📞 Bog'lanish: SOBITXONOV RAUFXON RAHMONXON O'G'LI\n+998941005242\n\n🗓 E'lon sanasi: 30.11.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 23,
+     "type": "bold"
+    },
+    {
+     "offset": 381,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 429,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 462,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 138022,
+    "url": "https://osonish.uz/vacancies/138022",
+    "kasb": "Kiyim tikuvchi (chevar)",
+    "slots": 2,
+    "experience": "1-3 yil",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1",
+    "education": "",
+    "gender": "Ayol",
+    "address": "Наманганская область, Касансайский район, махаллинский сход граждан Навбахор-1",
+    "title": "Kiyim tikuvchi (chevar)",
+    "org": "Kosonsoy Ta'mirlash Zavodi Mas'uliyati Cheklangan Jamiyat",
+    "district": "Kosonsoy tumani",
+    "salary": "1 500 000 dan 2 000 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "SOBITXONOV RAUFXON RAHMONXON O'G'LI",
+    "hr_phone": "+998 94 100 52 42",
+    "date": "30.11.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -15492,11 +15600,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "30.11.2026 14:25",
-  "scanned": 0,
-  "sent": 0,
+  "time": "30.11.2026 14:32",
+  "scanned": 22,
+  "sent": 2,
   "errors": 0,
-  "total_sent": 291
+  "total_sent": 293
  },
  "fails": {},
  "retry": {},
