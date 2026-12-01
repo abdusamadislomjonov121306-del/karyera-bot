@@ -1,5 +1,5 @@
 {
- "last_id": 139212,
+ "last_id": 139295,
  "offset": 596550740,
  "posts": {
   "116336": {
@@ -15677,6 +15677,60 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "139277": {
+   "msg_id": 1104,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 ARTIST-VOKALCHI (-SOLIST,-LAPARCHI, MAQOMCHI, HOFIZ )\n\n🏢 \"namangan Viloyati Musiqali Drama Teatri\" Davlat Muassasasi\n\n📍 Namangan shahar\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 3–5 yil\n\n💰 Maosh: 4 534 376 so'm\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 09:00–05:00\n\n📞 Bog'lanish: TOSHPO'LATOV NOZIM TOLIBJONOVICH\n+998952115566\n\n🗓 E'lon sanasi: 01.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 53,
+     "type": "bold"
+    },
+    {
+     "offset": 387,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 435,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 468,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 139277,
+    "url": "https://osonish.uz/vacancies/139277",
+    "kasb": "Artist-vokalchi (-solist,-laparchi, maqomchi, hofiz )",
+    "slots": 1,
+    "experience": "3-5 yil",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1, 09:00 - 05:00",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "Namangan shahar Usmon Nosir ko'cha 2-uy",
+    "title": "Artist-vokalchi (-solist,-laparchi, maqomchi, hofiz )",
+    "org": "\"namangan Viloyati Musiqali Drama Teatri\" Davlat Muassasasi",
+    "district": "Namangan shahar",
+    "salary": "4 534 376 so'm",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "TOSHPO'LATOV NOZIM TOLIBJONOVICH",
+    "hr_phone": "+998 95 211 55 66",
+    "date": "01.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -15718,11 +15772,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "01.12.2026 16:05",
-  "scanned": 0,
-  "sent": 0,
+  "time": "01.12.2026 16:11",
+  "scanned": 42,
+  "sent": 1,
   "errors": 0,
-  "total_sent": 295
+  "total_sent": 296
  },
  "fails": {},
  "retry": {},
