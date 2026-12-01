@@ -1,5 +1,5 @@
 {
- "last_id": 139337,
+ "last_id": 139360,
  "offset": 596550740,
  "posts": {
   "116336": {
@@ -15731,6 +15731,60 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "139350": {
+   "msg_id": 1105,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 RUS SINFLAR UCHUN INFORMATIKA FANIDAN MAKTAB O'QITUVCHISI\n\n🏢 \"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 2-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: muddatli\n\n🕗 Ish tartibi: haftasiga 4 kun ish, 3 kun dam, 08:00–16:00\n\n📞 Bog'lanish: BEGZOD XOLTURAYEV SHUXRATJONOVICH\n+998950827511\n\n🗓 E'lon sanasi: 01.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 57,
+     "type": "bold"
+    },
+    {
+     "offset": 452,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 500,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 533,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 139350,
+    "url": "https://osonish.uz/vacancies/139350",
+    "kasb": "Informatika fanidan maktab o'qituvchisi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Muddatli",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "4/3, 08:00 - 16:00",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганская область, Папский район, городской посёлок Уйгурсай",
+    "title": "rus sinflar uchun Informatika fanidan maktab o'qituvchisi",
+    "org": "\"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 2-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Pop tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "BEGZOD XOLTURAYEV SHUXRATJONOVICH",
+    "hr_phone": "+998 95 082 75 11",
+    "date": "01.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -15772,11 +15826,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "01.12.2026 16:24",
-  "scanned": 28,
-  "sent": 0,
+  "time": "01.12.2026 16:30",
+  "scanned": 16,
+  "sent": 1,
   "errors": 0,
-  "total_sent": 296
+  "total_sent": 297
  },
  "fails": {},
  "retry": {},
