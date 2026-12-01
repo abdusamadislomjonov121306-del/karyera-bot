@@ -1,5 +1,5 @@
 {
- "last_id": 139433,
+ "last_id": 139574,
  "offset": 596550740,
  "posts": {
   "116336": {
@@ -15785,6 +15785,60 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "139574": {
+   "msg_id": 1106,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 HOVLI TOZALOVCHI\n\n🏢 \"norin Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 19-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Norin tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 4 kun ish, 4 kun dam\n\n📞 Bog'lanish: UMAROV BEKZOD QODIRJONOVICH\n+998931033646\n\n🗓 E'lon sanasi: 01.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 16,
+     "type": "bold"
+    },
+    {
+     "offset": 409,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 457,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 490,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 139574,
+    "url": "https://osonish.uz/vacancies/139574",
+    "kasb": "Ofis farroshi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "4/4",
+    "education": "",
+    "gender": "Ayol",
+    "address": "Наманганская область, Нарынский район, населённый пункт Буритепа",
+    "title": "Hovli tozalovchi",
+    "org": "\"norin Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 19-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Norin tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "UMAROV BEKZOD QODIRJONOVICH",
+    "hr_phone": "+998 93 103 36 46",
+    "date": "01.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -15826,11 +15880,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "01.12.2026 17:59",
-  "scanned": 0,
-  "sent": 0,
+  "time": "01.12.2026 18:05",
+  "scanned": 65,
+  "sent": 1,
   "errors": 0,
-  "total_sent": 297
+  "total_sent": 298
  },
  "fails": {},
  "retry": {},
