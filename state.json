@@ -1,5 +1,5 @@
 {
- "last_id": 139773,
+ "last_id": 139905,
  "offset": 596550740,
  "posts": {
   "116336": {
@@ -15839,6 +15839,60 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "139847": {
+   "msg_id": 1107,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 MAKTABGACHA TA'LIM VA MAKTABDAN TASHQARI TA'LIM MUASSASALARI MUSIQA XODIMI\n\n🏢 \"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 14-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 5 yildan ortiq\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam\n\n📞 Bog'lanish: RAZZOQOVA NOZIMA\n+998773957295\n\n🗓 E'lon sanasi: 02.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 74,
+     "type": "bold"
+    },
+    {
+     "offset": 453,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 501,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 534,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 139847,
+    "url": "https://osonish.uz/vacancies/139847",
+    "kasb": "Maktabgacha ta'lim va maktabdan tashqari ta'lim muassasalari musiqa xodimi",
+    "slots": 1,
+    "experience": "5 yildan ortiq",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1",
+    "education": "Oliy bakalavr",
+    "gender": "Erkak",
+    "address": "Наманганская область, Папский район, населённый пункт Яккатут",
+    "title": "Maktabgacha ta'lim va maktabdan tashqari ta'lim muassasalari musiqa xodimi",
+    "org": "\"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 14-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Pop tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Razzoqova Nozima",
+    "hr_phone": "+998 77 395 72 95",
+    "date": "02.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -15880,11 +15934,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "02.12.2026 08:18",
-  "scanned": 0,
-  "sent": 0,
+  "time": "02.12.2026 16:09",
+  "scanned": 83,
+  "sent": 1,
   "errors": 0,
-  "total_sent": 298
+  "total_sent": 299
  },
  "fails": {},
  "retry": {},
