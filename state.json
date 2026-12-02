@@ -1,6 +1,6 @@
 {
- "last_id": 139905,
- "offset": 596550740,
+ "last_id": 140037,
+ "offset": 596550748,
  "posts": {
   "116336": {
    "msg_id": 165,
@@ -15844,7 +15844,7 @@
    "msg_id": 1107,
    "status": "pending",
    "variant": 0,
-   "caption": "🎓 MAKTABGACHA TA'LIM VA MAKTABDAN TASHQARI TA'LIM MUASSASALARI MUSIQA XODIMI\n\n🏢 \"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 14-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 5 yildan ortiq\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam\n\n📞 Bog'lanish: RAZZOQOVA NOZIMA\n+998773957295\n\n🗓 E'lon sanasi: 02.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 MAKTABGACHA TA'LIM VA MAKTABDAN TASHQARI TA'LIM MUASSASALARI MUSIQA XODIMI\n\n🏢 \"Pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 14-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 5 yildan ortiq\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam\n\n📞 Bog'lanish: RAZZOQOVA NOZIMA\n+998773957295\n\n🗓 E'lon sanasi: 02.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -15857,12 +15857,12 @@
      "type": "phone_number"
     },
     {
-     "offset": 501,
+     "offset": 500,
      "length": 29,
      "type": "bold"
     },
     {
-     "offset": 534,
+     "offset": 533,
      "length": 30,
      "type": "url"
     }
@@ -15934,9 +15934,9 @@
   "namangan"
  ],
  "stats": {
-  "time": "02.12.2026 16:09",
-  "scanned": 83,
-  "sent": 1,
+  "time": "02.12.2026 16:16",
+  "scanned": 92,
+  "sent": 0,
   "errors": 0,
   "total_sent": 299
  },
