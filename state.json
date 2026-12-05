@@ -1,5 +1,5 @@
 {
- "last_id": 143844,
+ "last_id": 143982,
  "offset": 596550749,
  "posts": {
   "116336": {
@@ -16055,6 +16055,168 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "143891": {
+   "msg_id": 1113,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 BOZOR SOTUVCHISI\n\n🏢 \"oq Qum Kelajagi\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Mingbuloq tumani\n\n👥 Bo'sh o'rinlar: 5 ta\n\n🎓 Ma'lumot: O'rta-maxsus\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 1 200 000 dan 1 500 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: ХАСАНБОЕВ ШЕРЗОД\n+998959888815\n\n🗓 E'lon sanasi: 05.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 16,
+     "type": "bold"
+    },
+    {
+     "offset": 337,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 385,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 418,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 143891,
+    "url": "https://osonish.uz/vacancies/143891",
+    "kasb": "Bozor sotuvchisi",
+    "slots": 5,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "O'rta-maxsus",
+    "gender": "Ahamiyatsiz",
+    "address": "Курикобод МФЙ",
+    "title": "Bozor sotuvchisi",
+    "org": "\"oq Qum Kelajagi\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Mingbuloq tumani",
+    "salary": "1 200 000 dan 1 500 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Хасанбоев Шерзод",
+    "hr_phone": "+998 95 988 88 15",
+    "date": "05.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "143899": {
+   "msg_id": 1114,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 YUK TASHUVCHI\n\n🏢 \"dostonbek-Sirojiddin Xamkor\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Mingbuloq tumani\n\n👥 Bo'sh o'rinlar: 5 ta\n\n🎓 Ma'lumot: O'rta-maxsus\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: 1 500 000 dan 1 800 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: HOLMATOV SAYDULLO HABIBULLAYEVICH\n+998937787414\n\n🗓 E'lon sanasi: 05.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 13,
+     "type": "bold"
+    },
+    {
+     "offset": 358,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 406,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 439,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 143899,
+    "url": "https://osonish.uz/vacancies/143899",
+    "kasb": "Yuk tashuvchi",
+    "slots": 5,
+    "experience": "1 yilgacha",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "O'rta-maxsus",
+    "gender": "Erkak",
+    "address": "Alami MFY",
+    "title": "Yuk tashuvchi",
+    "org": "\"dostonbek-Sirojiddin Xamkor\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Mingbuloq tumani",
+    "salary": "1 500 000 dan 1 800 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Holmatov Saydullo habibullayevich",
+    "hr_phone": "+998 93 778 74 14",
+    "date": "05.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "143935": {
+   "msg_id": 1115,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 CHAKANA SAVDO KORXONASI SOTUVCHISI\n\n🏢 Yuldashev Gani Usmanovich Yatt\n\n📍 Namangan viloyati, Mingbuloq tumani\n\n👥 Bo'sh o'rinlar: 5 ta\n\n🎓 Ma'lumot: O'rta-maxsus\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: 1 200 000 dan 1 500 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: YULDASHEV GANI\n+998946205510\n\n🗓 E'lon sanasi: 05.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 34,
+     "type": "bold"
+    },
+    {
+     "offset": 330,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 378,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 411,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 143935,
+    "url": "https://osonish.uz/vacancies/143935",
+    "kasb": "Chakana savdo korxonasi sotuvchisi",
+    "slots": 5,
+    "experience": "1 yilgacha",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "O'rta-maxsus",
+    "gender": "Erkak",
+    "address": "mustaqillik mfy",
+    "title": "Chakana savdo korxonasi sotuvchisi",
+    "org": "Yuldashev Gani Usmanovich Yatt",
+    "district": "Mingbuloq tumani",
+    "salary": "1 200 000 dan 1 500 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Yuldashev Gani",
+    "hr_phone": "+998 94 620 55 10",
+    "date": "05.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -16096,11 +16258,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "05.12.2026 14:00",
-  "scanned": 0,
-  "sent": 0,
+  "time": "05.12.2026 14:06",
+  "scanned": 43,
+  "sent": 3,
   "errors": 0,
-  "total_sent": 302
+  "total_sent": 305
  },
  "fails": {},
  "retry": {},
