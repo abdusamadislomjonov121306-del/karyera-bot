@@ -1,5 +1,5 @@
 {
- "last_id": 144203,
+ "last_id": 144302,
  "offset": 596550749,
  "posts": {
   "116336": {
@@ -16217,6 +16217,119 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "144269": {
+   "msg_id": 1116,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 MURABBIY\n\n🏢 \"chortoq Tuman Sport Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Chortoq tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: osonish.uz orqali — https://osonish.uz/vacancies/144269\n\n🗓 E'lon sanasi: 07.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 8,
+     "type": "bold"
+    },
+    {
+     "offset": 286,
+     "length": 10,
+     "type": "url"
+    },
+    {
+     "offset": 306,
+     "length": 35,
+     "type": "url"
+    },
+    {
+     "offset": 376,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 409,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 144269,
+    "url": "https://osonish.uz/vacancies/144269",
+    "kasb": "Murabbiy",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "",
+    "title": "Murabbiy",
+    "org": "\"chortoq Tuman Sport Maktabi\" Davlat Muassasasi",
+    "district": "Chortoq tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "",
+    "hr_phone": "",
+    "date": "07.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "144302": {
+   "msg_id": 1117,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 OSHXONADA YORDAMCHI ISHCHI\n\n🏢 \"ne'matilla Ota Qo'shbuloq\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Kosonsoy tumani\n\n👥 Bo'sh o'rinlar: 5 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 3 000 000 dan 4 500 000 so'mgacha\n\n📋 Ish turi: mavsumiy\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: ТУРСУНОВ БАХТИЁР\n+998773024044\n\n🗓 E'lon sanasi: 07.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 26,
+     "type": "bold"
+    },
+    {
+     "offset": 341,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 389,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 422,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 144302,
+    "url": "https://osonish.uz/vacancies/144302",
+    "kasb": "Oshxonada yordamchi ishchi",
+    "slots": 5,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Mavsumiy",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "Д113",
+    "title": "Oshxonada yordamchi ishchi",
+    "org": "\"ne'matilla Ota Qo'shbuloq\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Kosonsoy tumani",
+    "salary": "3 000 000 dan 4 500 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "ТУРСУНОВ БАХТИЁР",
+    "hr_phone": "+998 77 302 40 44",
+    "date": "07.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -16258,11 +16371,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "07.12.2026 10:33",
-  "scanned": 0,
-  "sent": 0,
+  "time": "07.12.2026 10:39",
+  "scanned": 58,
+  "sent": 2,
   "errors": 0,
-  "total_sent": 305
+  "total_sent": 307
  },
  "fails": {},
  "retry": {},
