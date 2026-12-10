@@ -1,5 +1,5 @@
 {
- "last_id": 146887,
+ "last_id": 146905,
  "offset": 596550789,
  "posts": {
   "116336": {
@@ -16389,6 +16389,114 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "146896": {
+   "msg_id": 1141,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 YORDAMCHI ISHCHI\n\n🏢 \"surxon Samo Arena\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Surxondaryo viloyati, Oltinsoy tumani\n\n👥 Bo'sh o'rinlar: 5 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 3 000 000 dan 3 500 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: AHROR DULMANOV O'ROLOVICH\n+998941443464\n\n🗓 E'lon sanasi: 10.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 16,
+     "type": "bold"
+    },
+    {
+     "offset": 349,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 397,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 430,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 146896,
+    "url": "https://osonish.uz/vacancies/146896",
+    "kasb": "Yordamchi ishchi",
+    "slots": 5,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "Сурхандарьинская область, Алтынсайский район, махаллинский сход граждан Корлик",
+    "title": "Yordamchi ishchi",
+    "org": "\"surxon Samo Arena\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Oltinsoy tumani",
+    "salary": "3 000 000 dan 3 500 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "AHROR DULMANOV O'ROLOVICH",
+    "hr_phone": "+998 94 144 34 64",
+    "date": "10.12.2026",
+    "region_key": "surxondaryo",
+    "region": "Surxondaryo viloyati",
+    "is_region": true
+   }
+  },
+  "146904": {
+   "msg_id": 1142,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 YORDAMCHI ISHCHI\n\n🏢 \"global Tezkor Original\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Surxondaryo viloyati, Oltinsoy tumani\n\n👥 Bo'sh o'rinlar: 4 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 3 500 000 dan 4 000 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam, 08:30–17:30\n\n📞 Bog'lanish: RAXMON MULKANOV YUNUSOVICH\n+998903774499\n\n🗓 E'lon sanasi: 10.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 16,
+     "type": "bold"
+    },
+    {
+     "offset": 387,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 435,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 468,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 146904,
+    "url": "https://osonish.uz/vacancies/146904",
+    "kasb": "Yordamchi ishchi",
+    "slots": 4,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2, 08:30 - 17:30",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "Сурхандарьинская область, Алтынсайский район, населённый пункт Алмазар, улица Дустлик, 40A",
+    "title": "Yordamchi ishchi",
+    "org": "\"global Tezkor Original\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Oltinsoy tumani",
+    "salary": "3 500 000 dan 4 000 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "RAXMON MULKANOV YUNUSOVICH",
+    "hr_phone": "+998 90 377 44 99",
+    "date": "10.12.2026",
+    "region_key": "surxondaryo",
+    "region": "Surxondaryo viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -16443,12 +16551,11 @@
   "xorazm"
  ],
  "stats": {
-  "time": "10.12.2026 18:47",
-  "scanned": 0,
-  "sent": 0,
-  "errors": 3,
-  "total_sent": 308,
-  "last_error": "146890: HTTPSConnectionPool(host='osonish.uz', port=443): Max retries exceeded with url: /vacancies/146890 (Caused by ConnectTimeoutError(<HTTPSConnection(host='osonish.uz', port=443) at 0x765f84cfd9d0>, 'Connection to osonish.uz timed out. (connect timeout=30)'))"
+  "time": "10.12.2026 18:53",
+  "scanned": 10,
+  "sent": 2,
+  "errors": 0,
+  "total_sent": 310
  },
  "fails": {},
  "retry": {},
