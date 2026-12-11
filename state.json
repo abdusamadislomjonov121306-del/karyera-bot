@@ -1,6 +1,6 @@
 {
  "last_id": 147415,
- "offset": 596550817,
+ "offset": 596550819,
  "posts": {
   "116336": {
    "msg_id": 165,
@@ -17082,7 +17082,7 @@
    "msg_id": 1174,
    "status": "pending",
    "variant": 0,
-   "caption": "🎓 BINOLAR QO'RIQCHISI\n\n🏢 \"inomjon Penobloklari\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 2 500 000 dan 3 500 000 so'mgacha\n\n📋 Ish turi: muddatli\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 18:00–09:00\n\n📞 Bog'lanish: XASANOV DONIYORBEK\n+998770068000\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 BINOLAR QO'RIQCHISI\n\n🏢 \"Inomjon Penobloklari\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 2 500 000 dan 3 500 000 so'mgacha\n\n📋 Ish turi: muddatli\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 18:00–09:00\n\n📞 Bog'lanish: XASANOV DONIYORBEK\n+998770068000\n\n🗓 E'lon sanasi: 11.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -17095,14 +17095,19 @@
      "type": "phone_number"
     },
     {
-     "offset": 414,
-     "length": 29,
+     "offset": 409,
+     "length": 37,
      "type": "bold"
     },
     {
-     "offset": 447,
+     "offset": 446,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 446,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -17173,9 +17178,9 @@
   "namangan"
  ],
  "stats": {
-  "time": "11.12.2026 15:30",
-  "scanned": 34,
-  "sent": 1,
+  "time": "11.12.2026 15:36",
+  "scanned": 0,
+  "sent": 0,
   "errors": 0,
   "total_sent": 321
  },
