@@ -1,6 +1,6 @@
 {
- "last_id": 146905,
- "offset": 596550789,
+ "last_id": 146921,
+ "offset": 596550797,
  "posts": {
   "116336": {
    "msg_id": 165,
@@ -16497,6 +16497,114 @@
     "region": "Surxondaryo viloyati",
     "is_region": true
    }
+  },
+  "146920": {
+   "msg_id": 1143,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 OSHPAZ\n\n🏢 \"farg'ona Shahar Maktabgacha Va Maktab Ta'limi Bo'limi 37-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Farg'ona shahar\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: O'rta-maxsus\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: 2 000 000 dan 3 000 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam, 07:00–16:00\n\n📞 Bog'lanish: FOZILOVA OYDINOY\n+998939797277\n\n🗓 E'lon sanasi: 10.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 6,
+     "type": "bold"
+    },
+    {
+     "offset": 405,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 453,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 486,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 146920,
+    "url": "https://osonish.uz/vacancies/146920",
+    "kasb": "Oshpaz",
+    "slots": 1,
+    "experience": "1 yilgacha",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2, 07:00 - 16:00",
+    "education": "O'rta-maxsus",
+    "gender": "Ayol",
+    "address": "Ферганский район, махаллинский сход граждан Машал, улица Машъал, 32B",
+    "title": "Oshpaz",
+    "org": "\"farg'ona Shahar Maktabgacha Va Maktab Ta'limi Bo'limi 37-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi",
+    "district": "Farg'ona shahar",
+    "salary": "2 000 000 dan 3 000 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Fozilova Oydinoy",
+    "hr_phone": "+998 93 979 72 77",
+    "date": "10.12.2026",
+    "region_key": "fargona",
+    "region": "Farg'ona viloyati",
+    "is_region": true
+   }
+  },
+  "146921": {
+   "msg_id": 1144,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 XO'JALIK MUDIRI\n\n🏢 \"farg'ona Shahar Maktabgacha Va Maktab Ta'limi Bo'limi 37-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Farg'ona shahar\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: O'rta-maxsus\n\n⏳ Tajriba: 3–5 yil\n\n💰 Maosh: 2 000 000 dan 3 000 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam, 08:00–17:00\n\n📞 Bog'lanish: FOZILOVA OYDINOY\n+998939797277\n\n🗓 E'lon sanasi: 10.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 15,
+     "type": "bold"
+    },
+    {
+     "offset": 411,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 459,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 492,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 146921,
+    "url": "https://osonish.uz/vacancies/146921",
+    "kasb": "Xo'jalik mudiri",
+    "slots": 1,
+    "experience": "3-5 yil",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2, 08:00 - 17:00",
+    "education": "O'rta-maxsus",
+    "gender": "Ayol",
+    "address": "Ферганский район, махаллинский сход граждан Машал, улица Машъал, 32B",
+    "title": "Xo'jalik mudiri",
+    "org": "\"farg'ona Shahar Maktabgacha Va Maktab Ta'limi Bo'limi 37-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi",
+    "district": "Farg'ona shahar",
+    "salary": "2 000 000 dan 3 000 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Fozilova Oydinoy",
+    "hr_phone": "+998 93 979 72 77",
+    "date": "10.12.2026",
+    "region_key": "fargona",
+    "region": "Farg'ona viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -16535,27 +16643,14 @@
   "1076": "135171"
  },
  "regions": [
-  "toshkent_sh",
-  "toshkent_v",
-  "qoraqalpog",
-  "andijon",
-  "buxoro",
-  "jizzax",
-  "qashqadaryo",
-  "navoiy",
-  "namangan",
-  "samarqand",
-  "surxondaryo",
-  "sirdaryo",
-  "fargona",
-  "xorazm"
+  "namangan"
  ],
  "stats": {
-  "time": "11.12.2026 09:34",
-  "scanned": 0,
-  "sent": 0,
+  "time": "11.12.2026 09:41",
+  "scanned": 4,
+  "sent": 2,
   "errors": 0,
-  "total_sent": 310
+  "total_sent": 312
  },
  "fails": {},
  "retry": {},
