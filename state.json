@@ -1,5 +1,5 @@
 {
- "last_id": 147018,
+ "last_id": 147147,
  "offset": 596550803,
  "posts": {
   "116336": {
@@ -16728,6 +16728,60 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "147068": {
+   "msg_id": 1159,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 BOG'BON\n\n🏢 \"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 22-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam\n\n📞 Bog'lanish: ABDURASULOVA DILAFRUZ RAXMATJONOVNA\n+998941586183\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 7,
+     "type": "bold"
+    },
+    {
+     "offset": 404,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 452,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 485,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 147068,
+    "url": "https://osonish.uz/vacancies/147068",
+    "kasb": "Bog'bon",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "22-umumiy o'rta talim maktabi",
+    "title": "Bog'bon",
+    "org": "\"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 22-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Pop tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "ABDURASULOVA DILAFRUZ RAXMATJONOVNA",
+    "hr_phone": "+998 94 158 61 83",
+    "date": "11.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -16769,11 +16823,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "11.12.2026 12:07",
-  "scanned": 0,
-  "sent": 0,
+  "time": "11.12.2026 12:13",
+  "scanned": 59,
+  "sent": 1,
   "errors": 0,
-  "total_sent": 314
+  "total_sent": 315
  },
  "fails": {},
  "retry": {},
