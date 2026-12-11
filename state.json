@@ -1,5 +1,5 @@
 {
- "last_id": 147415,
+ "last_id": 147471,
  "offset": 596550819,
  "posts": {
   "116336": {
@@ -17136,6 +17136,168 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "147430": {
+   "msg_id": 1177,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 RUS TILI VA ADABIYOTI FANIDAN MAKTAB O'QITUVCHISI\n\n🏢 \"namangan Shahar Yangi Namangan Tuman Maktabgacha Va Maktab Ta'lim Bo'limiga Qarashli 39-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Yangi Namangan tumani\n\n👥 Bo'sh o'rinlar: 2 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: 2 500 000 dan 3 500 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 08:00–15:00\n\n📞 Bog'lanish: ASKARALIYEV USMANDJON XXX\n+998939127667\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 49,
+     "type": "bold"
+    },
+    {
+     "offset": 486,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 534,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 567,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 147430,
+    "url": "https://osonish.uz/vacancies/147430",
+    "kasb": "Rus tili va adabiyoti fanidan maktab o'qituvchisi",
+    "slots": 2,
+    "experience": "1 yilgacha",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1, 08:00 - 15:00",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "ул. Дустлик, 3B, махаллинский сход граждан Гулистон, Наманган",
+    "title": "Rus tili va adabiyoti fanidan maktab o'qituvchisi",
+    "org": "\"namangan Shahar Yangi Namangan Tuman Maktabgacha Va Maktab Ta'lim Bo'limiga Qarashli 39-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Yangi Namangan tumani",
+    "salary": "2 500 000 dan 3 500 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "ASKARALIYEV USMANDJON XXX",
+    "hr_phone": "+998 93 912 76 67",
+    "date": "11.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "147439": {
+   "msg_id": 1178,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 O'T YOQUVCHI\n\n🏢 \"norin Gaz Suv Montaj\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Norin tumani\n\n👥 Bo'sh o'rinlar: 68 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 3 kun ish, 3 kun dam, 08:00–08:00\n\n📞 Bog'lanish: ZAFARJON ABDULLAYEV MADAMINOVICH\n+998505252121\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 12,
+     "type": "bold"
+    },
+    {
+     "offset": 360,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 408,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 441,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 147439,
+    "url": "https://osonish.uz/vacancies/147439",
+    "kasb": "O't yoquvchi",
+    "slots": 68,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "3/3, 08:00 - 08:00",
+    "education": "",
+    "gender": "Erkak",
+    "address": "Norin tuman Yaydoq MFY",
+    "title": "O't yoquvchi",
+    "org": "\"norin Gaz Suv Montaj\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Norin tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "ZAFARJON ABDULLAYEV MADAMINOVICH",
+    "hr_phone": "+998 50 525 21 21",
+    "date": "11.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "147442": {
+   "msg_id": 1179,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 MATEMATIKA (ALGEBRA VA GEOMETRIYA) FANIDAN MAKTAB O'QITUVCHISI\n\n🏢 \"namangan Shahar Yangi Namangan Tuman Maktabgacha Va Maktab Ta'lim Bo'limiga Qarashli 39-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Yangi Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: 3 500 000 dan 4 500 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 08:00–15:00\n\n📞 Bog'lanish: ASKARALIYEV USMANDJON XXX\n+998939127667\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 62,
+     "type": "bold"
+    },
+    {
+     "offset": 499,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 547,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 580,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 147442,
+    "url": "https://osonish.uz/vacancies/147442",
+    "kasb": "Matematika (algebra va geometriya) fanidan maktab o'qituvchisi",
+    "slots": 1,
+    "experience": "1 yilgacha",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1, 08:00 - 15:00",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "ул. Дустлик, 3B, махаллинский сход граждан Гулистон, Наманган",
+    "title": "Matematika (algebra va geometriya) fanidan maktab o'qituvchisi",
+    "org": "\"namangan Shahar Yangi Namangan Tuman Maktabgacha Va Maktab Ta'lim Bo'limiga Qarashli 39-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Yangi Namangan tumani",
+    "salary": "3 500 000 dan 4 500 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "ASKARALIYEV USMANDJON XXX",
+    "hr_phone": "+998 93 912 76 67",
+    "date": "11.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -17178,11 +17340,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "11.12.2026 15:36",
-  "scanned": 0,
-  "sent": 0,
+  "time": "11.12.2026 15:42",
+  "scanned": 22,
+  "sent": 3,
   "errors": 0,
-  "total_sent": 321
+  "total_sent": 324
  },
  "fails": {},
  "retry": {},
