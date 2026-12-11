@@ -1,6 +1,6 @@
 {
  "last_id": 147312,
- "offset": 596550805,
+ "offset": 596550815,
  "posts": {
   "116336": {
    "msg_id": 165,
@@ -16731,7 +16731,7 @@
   },
   "147068": {
    "msg_id": 1159,
-   "status": "pending",
+   "status": "posted",
    "variant": 0,
    "caption": "🎓 BOG'BON\n\n🏢 \"Pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 22-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam\n\n📞 Bog'lanish: ABDURASULOVA DILAFRUZ RAXMATJONOVNA\n+998941586183\n\n🗓 E'lon sanasi: 11.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
@@ -16790,7 +16790,7 @@
   },
   "147273": {
    "msg_id": 1162,
-   "status": "pending",
+   "status": "rejected",
    "variant": 0,
    "caption": "🎓 G'ISHTLI CHAY PRESSLOVCHI\n\n🏢 \"maxfuzaxon Shavkatjon\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: osonish.uz orqali — https://osonish.uz/vacancies/147273\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
@@ -16849,9 +16849,9 @@
   },
   "147283": {
    "msg_id": 1163,
-   "status": "pending",
+   "status": "rejected",
    "variant": 0,
-   "caption": "🎓 OSHPAZ\n\n🏢 \"maxfuzaxon Shavkatjon\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: IBROHIM HOSHIMJONOV SHAVKAT O'G'LI\n+998939491381\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 OSHPAZ\n\n🏢 \"Maxfuzaxon Shavkatjon\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: IBROHIM HOSHIMJONOV SHAVKAT O'G'LI\n+998939491381\n\n🗓 E'lon sanasi: 11.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -16864,14 +16864,19 @@
      "type": "phone_number"
     },
     {
-     "offset": 373,
-     "length": 29,
+     "offset": 369,
+     "length": 36,
      "type": "bold"
     },
     {
-     "offset": 406,
+     "offset": 405,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 405,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -16903,9 +16908,9 @@
   },
   "147284": {
    "msg_id": 1164,
-   "status": "pending",
+   "status": "rejected",
    "variant": 0,
-   "caption": "🎓 HUDUD TOZALOVCHISI\n\n🏢 \"maxfuzaxon Shavkatjon\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: IBROHIM HOSHIMJONOV SHAVKAT O'G'LI\n+998939491381\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 HUDUD TOZALOVCHISI\n\n🏢 \"Maxfuzaxon Shavkatjon\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: IBROHIM HOSHIMJONOV SHAVKAT O'G'LI\n+998939491381\n\n🗓 E'lon sanasi: 11.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -16918,14 +16923,19 @@
      "type": "phone_number"
     },
     {
-     "offset": 390,
-     "length": 29,
+     "offset": 385,
+     "length": 37,
      "type": "bold"
     },
     {
-     "offset": 423,
+     "offset": 422,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 422,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -16957,7 +16967,7 @@
   },
   "147286": {
    "msg_id": 1165,
-   "status": "pending",
+   "status": "rejected",
    "variant": 0,
    "caption": "🎓 ELEKTR MUHANDISI YORDAMCHISI\n\n🏢 \"maxfuzaxon Shavkatjon\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: 1–3 yil\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: IBROHIM HOSHIMJONOV SHAVKAT O'G'LI\n+998939491381\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
@@ -17043,13 +17053,14 @@
   "985": "129197",
   "986": "129197",
   "1041": "132341",
-  "1076": "135171"
+  "1076": "135171",
+  "1166": "147273"
  },
  "regions": [
   "namangan"
  ],
  "stats": {
-  "time": "11.12.2026 14:39",
+  "time": "11.12.2026 14:46",
   "scanned": 0,
   "sent": 0,
   "errors": 0,
