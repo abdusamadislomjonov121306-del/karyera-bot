@@ -1,5 +1,5 @@
 {
- "last_id": 146958,
+ "last_id": 146990,
  "offset": 596550797,
  "posts": {
   "116336": {
@@ -16605,6 +16605,119 @@
     "region": "Farg'ona viloyati",
     "is_region": true
    }
+  },
+  "146976": {
+   "msg_id": 1153,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 TRENER\n\n🏢 \"davlatobod Tumani Sport Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Davlatobod tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 3–5 yil\n\n💰 Maosh: 3 000 000 dan 4 000 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam\n\n📞 Bog'lanish: DJORAYEVA NARGIZA\n+998945002501\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 6,
+     "type": "bold"
+    },
+    {
+     "offset": 344,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 392,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 425,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 146976,
+    "url": "https://osonish.uz/vacancies/146976",
+    "kasb": "Bolalar sport o'yinlari (turlari) bo'yicha murabbiy",
+    "slots": 1,
+    "experience": "3-5 yil",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "5-A kichik tuman Istiqlol MFY 23 b uy",
+    "title": "Trener",
+    "org": "\"davlatobod Tumani Sport Maktabi\" Davlat Muassasasi",
+    "district": "Davlatobod tumani",
+    "salary": "3 000 000 dan 4 000 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Djorayeva Nargiza",
+    "hr_phone": "+998 94 500 25 01",
+    "date": "11.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "146990": {
+   "msg_id": 1154,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 LINIYA MEXANIGI\n\n🏢 \"mingbuloq Tuman Yo'llardan Foydalanish\" Davlat Muassasasi\n\n📍 Namangan viloyati, Mingbuloq tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: 5 yildan ortiq\n\n💰 Maosh: 2 000 000 dan 3 000 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 08:00–16:00\n\n📞 Bog'lanish: osonish.uz orqali — https://osonish.uz/vacancies/146990\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 15,
+     "type": "bold"
+    },
+    {
+     "offset": 359,
+     "length": 10,
+     "type": "url"
+    },
+    {
+     "offset": 379,
+     "length": 35,
+     "type": "url"
+    },
+    {
+     "offset": 449,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 482,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 146990,
+    "url": "https://osonish.uz/vacancies/146990",
+    "kasb": "Liniya mexanigi",
+    "slots": 1,
+    "experience": "5 yildan ortiq",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1, 08:00 - 16:00",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "",
+    "title": "Liniya mexanigi",
+    "org": "\"mingbuloq Tuman Yo'llardan Foydalanish\" Davlat Muassasasi",
+    "district": "Mingbuloq tumani",
+    "salary": "2 000 000 dan 3 000 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "",
+    "hr_phone": "",
+    "date": "11.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -16646,11 +16759,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "11.12.2026 10:19",
-  "scanned": 0,
-  "sent": 0,
+  "time": "11.12.2026 10:25",
+  "scanned": 11,
+  "sent": 2,
   "errors": 0,
-  "total_sent": 312
+  "total_sent": 314
  },
  "fails": {},
  "retry": {},
