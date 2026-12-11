@@ -1,5 +1,5 @@
 {
- "last_id": 147208,
+ "last_id": 147312,
  "offset": 596550805,
  "posts": {
   "116336": {
@@ -16787,6 +16787,227 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "147273": {
+   "msg_id": 1162,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 G'ISHTLI CHAY PRESSLOVCHI\n\n🏢 \"maxfuzaxon Shavkatjon\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: osonish.uz orqali — https://osonish.uz/vacancies/147273\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 25,
+     "type": "bold"
+    },
+    {
+     "offset": 314,
+     "length": 10,
+     "type": "url"
+    },
+    {
+     "offset": 334,
+     "length": 35,
+     "type": "url"
+    },
+    {
+     "offset": 404,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 437,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 147273,
+    "url": "https://osonish.uz/vacancies/147273",
+    "kasb": "G'ishtli chay presslovchi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Erkak",
+    "address": "",
+    "title": "G'ishtli chay presslovchi",
+    "org": "\"maxfuzaxon Shavkatjon\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Uchqo'rg'on tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "",
+    "hr_phone": "",
+    "date": "11.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "147283": {
+   "msg_id": 1163,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 OSHPAZ\n\n🏢 \"maxfuzaxon Shavkatjon\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: IBROHIM HOSHIMJONOV SHAVKAT O'G'LI\n+998939491381\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 6,
+     "type": "bold"
+    },
+    {
+     "offset": 325,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 373,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 406,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 147283,
+    "url": "https://osonish.uz/vacancies/147283",
+    "kasb": "Oshpaz",
+    "slots": 1,
+    "experience": "1 yilgacha",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Erkak",
+    "address": "Наманганская область, Учкурганский район, махаллинский сход граждан Курама, улица Афросиёб",
+    "title": "Oshpaz",
+    "org": "\"maxfuzaxon Shavkatjon\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Uchqo'rg'on tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "IBROHIM HOSHIMJONOV SHAVKAT O'G'LI",
+    "hr_phone": "+998 93 949 13 81",
+    "date": "11.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "147284": {
+   "msg_id": 1164,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 HUDUD TOZALOVCHISI\n\n🏢 \"maxfuzaxon Shavkatjon\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: IBROHIM HOSHIMJONOV SHAVKAT O'G'LI\n+998939491381\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 18,
+     "type": "bold"
+    },
+    {
+     "offset": 342,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 390,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 423,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 147284,
+    "url": "https://osonish.uz/vacancies/147284",
+    "kasb": "Hudud tozalovchisi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Erkak",
+    "address": "Наманганская область, Учкурганский район, махаллинский сход граждан Курама, улица Афросиёб",
+    "title": "Hudud tozalovchisi",
+    "org": "\"maxfuzaxon Shavkatjon\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Uchqo'rg'on tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "IBROHIM HOSHIMJONOV SHAVKAT O'G'LI",
+    "hr_phone": "+998 93 949 13 81",
+    "date": "11.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "147286": {
+   "msg_id": 1165,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 ELEKTR MUHANDISI YORDAMCHISI\n\n🏢 \"maxfuzaxon Shavkatjon\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: 1–3 yil\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: IBROHIM HOSHIMJONOV SHAVKAT O'G'LI\n+998939491381\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 28,
+     "type": "bold"
+    },
+    {
+     "offset": 344,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 392,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 425,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 147286,
+    "url": "https://osonish.uz/vacancies/147286",
+    "kasb": "Elektr muhandisi yordamchisi",
+    "slots": 1,
+    "experience": "1-3 yil",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Erkak",
+    "address": "Наманганская область, Учкурганский район, махаллинский сход граждан Курама, улица Афросиёб",
+    "title": "Elektr muhandisi yordamchisi",
+    "org": "\"maxfuzaxon Shavkatjon\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Uchqo'rg'on tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "IBROHIM HOSHIMJONOV SHAVKAT O'G'LI",
+    "hr_phone": "+998 93 949 13 81",
+    "date": "11.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -16828,11 +17049,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "11.12.2026 14:27",
-  "scanned": 0,
-  "sent": 0,
+  "time": "11.12.2026 14:33",
+  "scanned": 51,
+  "sent": 4,
   "errors": 0,
-  "total_sent": 315
+  "total_sent": 319
  },
  "fails": {},
  "retry": {},
