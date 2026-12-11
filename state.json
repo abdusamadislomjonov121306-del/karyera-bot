@@ -1,6 +1,6 @@
 {
  "last_id": 147208,
- "offset": 596550803,
+ "offset": 596550805,
  "posts": {
   "116336": {
    "msg_id": 165,
@@ -16733,7 +16733,7 @@
    "msg_id": 1159,
    "status": "pending",
    "variant": 0,
-   "caption": "🎓 BOG'BON\n\n🏢 \"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 22-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam\n\n📞 Bog'lanish: ABDURASULOVA DILAFRUZ RAXMATJONOVNA\n+998941586183\n\n🗓 E'lon sanasi: 11.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 BOG'BON\n\n🏢 \"Pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 22-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam\n\n📞 Bog'lanish: ABDURASULOVA DILAFRUZ RAXMATJONOVNA\n+998941586183\n\n🗓 E'lon sanasi: 11.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -16746,14 +16746,19 @@
      "type": "phone_number"
     },
     {
-     "offset": 452,
-     "length": 29,
+     "offset": 448,
+     "length": 36,
      "type": "bold"
     },
     {
-     "offset": 485,
+     "offset": 484,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 484,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -16823,7 +16828,7 @@
   "namangan"
  ],
  "stats": {
-  "time": "11.12.2026 14:14",
+  "time": "11.12.2026 14:20",
   "scanned": 0,
   "sent": 0,
   "errors": 0,
