@@ -1,5 +1,5 @@
 {
- "last_id": 147672,
+ "last_id": 147806,
  "offset": 596550828,
  "posts": {
   "116336": {
@@ -17303,6 +17303,60 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "147753": {
+   "msg_id": 1186,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 ENAGA\n\n🏢 \"xosiyatxon Mega Farm\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: kunlik\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: XOSIYATXON NO''MONOVA ISOMIDDIN QIZI\n+998958570488\n\n🗓 E'lon sanasi: 12.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 5,
+     "type": "bold"
+    },
+    {
+     "offset": 314,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 362,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 395,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 147753,
+    "url": "https://osonish.uz/vacancies/147753",
+    "kasb": "Enaga",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Kunlik",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганская область, Учкурганский район, махаллинский сход граждан Чек, улица Янги, 18",
+    "title": "Enaga",
+    "org": "\"xosiyatxon Mega Farm\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Uchqo'rg'on tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "XOSIYATXON NO''MONOVA ISOMIDDIN QIZI",
+    "hr_phone": "+998 95 857 04 88",
+    "date": "12.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -17345,11 +17399,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "12.12.2026 11:40",
-  "scanned": 0,
-  "sent": 0,
+  "time": "12.12.2026 11:47",
+  "scanned": 58,
+  "sent": 1,
   "errors": 0,
-  "total_sent": 324
+  "total_sent": 325
  },
  "fails": {},
  "retry": {},
