@@ -1,5 +1,5 @@
 {
- "last_id": 147998,
+ "last_id": 148053,
  "offset": 596550830,
  "posts": {
   "116336": {
@@ -17362,6 +17362,60 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "148033": {
+   "msg_id": 1189,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 DURADGORLIK ISHLARI USTASI\n\n🏢 \"10-Xmkk\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uychi tumani\n\n👥 Bo'sh o'rinlar: 2 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 08:00–19:00\n\n📞 Bog'lanish: 998939251202\n+998939251202\n\n🗓 E'lon sanasi: 12.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 26,
+     "type": "bold"
+    },
+    {
+     "offset": 340,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 388,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 421,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 148033,
+    "url": "https://osonish.uz/vacancies/148033",
+    "kasb": "Duradgorlik ishlari ustasi",
+    "slots": 2,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1, 08:00 - 19:00",
+    "education": "",
+    "gender": "Erkak",
+    "address": "Наманган вилоят Уйчи туман Олмрут мфй",
+    "title": "Duradgorlik ishlari ustasi",
+    "org": "\"10-Xmkk\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Uychi tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "998939251202",
+    "hr_phone": "+998 93 925 12 02",
+    "date": "12.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -17404,11 +17458,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "12.12.2026 13:59",
-  "scanned": 34,
-  "sent": 0,
+  "time": "12.12.2026 14:06",
+  "scanned": 8,
+  "sent": 1,
   "errors": 0,
-  "total_sent": 325
+  "total_sent": 326
  },
  "fails": {},
  "retry": {},
