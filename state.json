@@ -1,5 +1,5 @@
 {
- "last_id": 148302,
+ "last_id": 148359,
  "offset": 596550832,
  "posts": {
   "116336": {
@@ -17416,6 +17416,60 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "148313": {
+   "msg_id": 1190,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 OSHXONA ISHCHISI\n\n🏢 \"parizoda Honim\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 5 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 2 000 000 dan 3 000 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: ZOXIDJON ATAMIRZAYEV MIRZAMAXMUDOVICH\n+998972318882\n\n🗓 E'lon sanasi: 12.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 16,
+     "type": "bold"
+    },
+    {
+     "offset": 358,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 406,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 439,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 148313,
+    "url": "https://osonish.uz/vacancies/148313",
+    "kasb": "Oshxona ishchisi",
+    "slots": 5,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Soatbay",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "Namangan viloyati, Учқўрғон тумани, Каттачек маҳалласи, Baxt, Katta Chek MFY, Mustaqillik ko'chasi, 1-uy",
+    "title": "Oshxona ishchisi",
+    "org": "\"parizoda Honim\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Uchqo'rg'on tumani",
+    "salary": "2 000 000 dan 3 000 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "ZOXIDJON ATAMIRZAYEV MIRZAMAXMUDOVICH",
+    "hr_phone": "+998 97 231 88 82",
+    "date": "12.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -17458,11 +17512,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "12.12.2026 16:50",
-  "scanned": 0,
-  "sent": 0,
+  "time": "12.12.2026 16:56",
+  "scanned": 13,
+  "sent": 1,
   "errors": 0,
-  "total_sent": 326
+  "total_sent": 327
  },
  "fails": {},
  "retry": {},
