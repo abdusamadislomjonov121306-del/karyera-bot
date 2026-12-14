@@ -1,6 +1,6 @@
 {
  "last_id": 149063,
- "offset": 596550832,
+ "offset": 596550836,
  "posts": {
   "116336": {
    "msg_id": 165,
@@ -17475,7 +17475,7 @@
    "msg_id": 1192,
    "status": "pending",
    "variant": 0,
-   "caption": "🎓 BUXGALTERIYA HISOBINI YURITISH BO'YICHA YORDAMCHI\n\n🏢 \"sadafxon Star\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 5 000 000 dan 7 000 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: XALILOVA GULXAYO ABDUJALIL QIZI\n+998952428680\n\n🗓 E'lon sanasi: 14.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 BUXGALTERIYA HISOBINI YURITISH BO'YICHA YORDAMCHI\n\n🏢 \"Sadafxon Star\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Uchqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Tajribali\n\n💰 Maosh: 5 000 000 dan 7 000 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: XALILOVA GULXAYO ABDUJALIL QIZI\n+998952428680\n\n🗓 E'lon sanasi: 14.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -17483,19 +17483,24 @@
      "type": "bold"
     },
     {
-     "offset": 384,
+     "offset": 354,
      "length": 13,
      "type": "phone_number"
     },
     {
-     "offset": 432,
-     "length": 29,
+     "offset": 398,
+     "length": 36,
      "type": "bold"
     },
     {
-     "offset": 465,
+     "offset": 434,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 434,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -17566,7 +17571,7 @@
   "namangan"
  ],
  "stats": {
-  "time": "14.12.2026 15:29",
+  "time": "14.12.2026 15:36",
   "scanned": 0,
   "sent": 0,
   "errors": 0,
