@@ -17512,12 +17512,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "14.12.2026 06:26",
+  "time": "14.12.2026 06:33",
   "scanned": 0,
   "sent": 0,
-  "errors": 1,
-  "total_sent": 327,
-  "last_error": "ID ro'yxati: osonish.uz'dan birorta ham ID olinmadi (sayt javob bermayapti yoki bloklagan)"
+  "errors": 0,
+  "total_sent": 327
  },
  "fails": {},
  "retry": {},
