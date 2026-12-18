@@ -1,6 +1,6 @@
 {
  "last_id": 151458,
- "offset": 596550841,
+ "offset": 596550850,
  "posts": {
   "116336": {
    "msg_id": 165,
@@ -17534,7 +17534,7 @@
    "msg_id": 1198,
    "status": "pending",
    "variant": 0,
-   "caption": "🎓 KIMYO FANI O'QITUVCHISI\n\n🏢 \"yangiqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 39-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Yangiqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam\n\n📞 Bog'lanish: NAZAROV AKMALJON SOBIRJONOVICH\n+998930759336\n\n🗓 E'lon sanasi: 18.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 KIMYO FANI O'QITUVCHISI\n\n🏢 \"Yangiqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 39-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Yangiqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam\n\n📞 Bog'lanish: NAZAROV AKMALJON SOBIRJONOVICH\n+998930759336\n\n🗓 E'lon sanasi: 18.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -17542,19 +17542,24 @@
      "type": "bold"
     },
     {
-     "offset": 437,
+     "offset": 409,
      "length": 13,
      "type": "phone_number"
     },
     {
-     "offset": 485,
-     "length": 29,
+     "offset": 452,
+     "length": 37,
      "type": "bold"
     },
     {
-     "offset": 518,
+     "offset": 489,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 489,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -17588,7 +17593,7 @@
    "msg_id": 1199,
    "status": "pending",
    "variant": 0,
-   "caption": "🎓 TARBIYA FANI O'QITUVCHSI\n\n🏢 \"yangiqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 39-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Yangiqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam\n\n📞 Bog'lanish: NAZAROV AKMALJON SOBIRJONOVICH\n+998930759336\n\n🗓 E'lon sanasi: 18.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 TARBIYA FANI O'QITUVCHSI\n\n🏢 \"Yangiqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 39-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Yangiqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam\n\n📞 Bog'lanish: NAZAROV AKMALJON SOBIRJONOVICH\n+998930759336\n\n🗓 E'lon sanasi: 18.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -17596,19 +17601,24 @@
      "type": "bold"
     },
     {
-     "offset": 438,
+     "offset": 410,
      "length": 13,
      "type": "phone_number"
     },
     {
-     "offset": 486,
-     "length": 29,
+     "offset": 454,
+     "length": 36,
      "type": "bold"
     },
     {
-     "offset": 519,
+     "offset": 490,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 490,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -17640,9 +17650,9 @@
   },
   "151425": {
    "msg_id": 1200,
-   "status": "pending",
+   "status": "posted",
    "variant": 0,
-   "caption": "🎓 MUSIQA FANIDAN MAKTAB O'QITUVCHISI\n\n🏢 \"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 61-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: BOYBABOYEV SHERMUROD MAMIRJONOVICH\n+998993844141\n\n🗓 E'lon sanasi: 18.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 MUSIQA FANIDAN MAKTAB O'QITUVCHISI\n\n🏢 \"Pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 61-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: BOYBABOYEV SHERMUROD MAMIRJONOVICH\n+998993844141\n\n🗓 E'lon sanasi: 18.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -17655,14 +17665,19 @@
      "type": "phone_number"
     },
     {
-     "offset": 456,
-     "length": 29,
+     "offset": 452,
+     "length": 36,
      "type": "bold"
     },
     {
-     "offset": 489,
+     "offset": 488,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 488,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -17733,9 +17748,9 @@
   "namangan"
  ],
  "stats": {
-  "time": "18.12.2026 12:33",
-  "scanned": 29,
-  "sent": 3,
+  "time": "18.12.2026 12:39",
+  "scanned": 0,
+  "sent": 0,
   "errors": 0,
   "total_sent": 331
  },
