@@ -1,5 +1,5 @@
 {
- "last_id": 151388,
+ "last_id": 151458,
  "offset": 596550841,
  "posts": {
   "116336": {
@@ -17529,6 +17529,168 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "151391": {
+   "msg_id": 1198,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 KIMYO FANI O'QITUVCHISI\n\n🏢 \"yangiqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 39-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Yangiqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam\n\n📞 Bog'lanish: NAZAROV AKMALJON SOBIRJONOVICH\n+998930759336\n\n🗓 E'lon sanasi: 18.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 23,
+     "type": "bold"
+    },
+    {
+     "offset": 437,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 485,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 518,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 151391,
+    "url": "https://osonish.uz/vacancies/151391",
+    "kasb": "Biokimyo-fizik",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганская область, Янгикурганский район, населённый пункт Рават",
+    "title": "Kimyo fani o'qituvchisi",
+    "org": "\"yangiqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 39-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Yangiqo'rg'on tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "NAZAROV AKMALJON SOBIRJONOVICH",
+    "hr_phone": "+998 93 075 93 36",
+    "date": "18.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "151398": {
+   "msg_id": 1199,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 TARBIYA FANI O'QITUVCHSI\n\n🏢 \"yangiqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 39-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Yangiqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam\n\n📞 Bog'lanish: NAZAROV AKMALJON SOBIRJONOVICH\n+998930759336\n\n🗓 E'lon sanasi: 18.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 24,
+     "type": "bold"
+    },
+    {
+     "offset": 438,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 486,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 519,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 151398,
+    "url": "https://osonish.uz/vacancies/151398",
+    "kasb": "Kuni uzaytirilgan guruh tarbiyachisi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганская область, Янгикурганский район, населённый пункт Рават",
+    "title": "Tarbiya fani o'qituvchsi",
+    "org": "\"yangiqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 39-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Yangiqo'rg'on tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "NAZAROV AKMALJON SOBIRJONOVICH",
+    "hr_phone": "+998 93 075 93 36",
+    "date": "18.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "151425": {
+   "msg_id": 1200,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 MUSIQA FANIDAN MAKTAB O'QITUVCHISI\n\n🏢 \"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 61-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: BOYBABOYEV SHERMUROD MAMIRJONOVICH\n+998993844141\n\n🗓 E'lon sanasi: 18.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 34,
+     "type": "bold"
+    },
+    {
+     "offset": 408,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 456,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 489,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 151425,
+    "url": "https://osonish.uz/vacancies/151425",
+    "kasb": "Musiqa fanidan maktab o'qituvchisi",
+    "slots": 1,
+    "experience": "1 yilgacha",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганская область, Папский район",
+    "title": "Musiqa fanidan maktab o'qituvchisi",
+    "org": "\"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 61-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Pop tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "BOYBABOYEV SHERMUROD MAMIRJONOVICH",
+    "hr_phone": "+998 99 384 41 41",
+    "date": "18.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -17571,11 +17733,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "18.12.2026 12:26",
-  "scanned": 0,
-  "sent": 0,
+  "time": "18.12.2026 12:33",
+  "scanned": 29,
+  "sent": 3,
   "errors": 0,
-  "total_sent": 328
+  "total_sent": 331
  },
  "fails": {},
  "retry": {},
