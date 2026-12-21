@@ -1,6 +1,6 @@
 {
  "last_id": 151963,
- "offset": 596550867,
+ "offset": 596550875,
  "posts": {
   "116336": {
    "msg_id": 165,
@@ -17888,7 +17888,7 @@
    "msg_id": 1222,
    "status": "pending",
    "variant": 0,
-   "caption": "🎓 TA'LIM TASHKILOTLARI FARROSHI\n\n🏢 \"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 28-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: SOQIMATOVA AZIZA NEMATJANOVNA\n+998885918386\n\n🗓 E'lon sanasi: 21.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 TA'LIM TASHKILOTLARI FARROSHI\n\n🏢 \"Namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 28-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: SOQIMATOVA AZIZA NEMATJANOVNA\n+998885918386\n\n🗓 E'lon sanasi: 21.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -17901,14 +17901,19 @@
      "type": "phone_number"
     },
     {
-     "offset": 440,
-     "length": 29,
+     "offset": 436,
+     "length": 36,
      "type": "bold"
     },
     {
-     "offset": 473,
+     "offset": 472,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 472,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -17942,7 +17947,7 @@
    "msg_id": 1223,
    "status": "pending",
    "variant": 0,
-   "caption": "🎓 AVTOTRANSPORT VOSITALARIGA TEXNIK XIZMAT KO'RSATISH, TA'MIRLASH VA EKSPLUATATSIYA QILISH BO'YICHA KASBIY TA'LIM TASHKILOTI O'QITUVCHISI\n\n🏢 \"yangiqo'rg'on Tuman 1-Son Texnikumi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Yangiqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: NISHONBAYEV NOZIRJON TURSUNBAYEVICH\n+998939166923\n\n🗓 E'lon sanasi: 21.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 AVTOTRANSPORT VOSITALARIGA TEXNIK XIZMAT KO'RSATISH, TA'MIRLASH VA EKSPLUATATSIYA QILISH BO'YICHA KASBIY TA'LIM TASHKILOTI O'QITUVCHISI\n\n🏢 \"Yangiqo'rg'on Tuman 1-Son Texnikumi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Yangiqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: NISHONBAYEV NOZIRJON TURSUNBAYEVICH\n+998939166923\n\n🗓 E'lon sanasi: 21.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -17950,19 +17955,24 @@
      "type": "bold"
     },
     {
-     "offset": 463,
+     "offset": 409,
      "length": 13,
      "type": "phone_number"
     },
     {
-     "offset": 511,
-     "length": 29,
+     "offset": 453,
+     "length": 36,
      "type": "bold"
     },
     {
-     "offset": 544,
+     "offset": 489,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 489,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -17996,7 +18006,7 @@
    "msg_id": 1224,
    "status": "pending",
    "variant": 0,
-   "caption": "🎓 МАСТЕР\n\n🏢 \"lifetime Stones\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Chust tumani\n\n👥 Bo'sh o'rinlar: 2 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1–3 yil\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: BOYXONOVA ADASHOY\n+998945751770\n\n🗓 E'lon sanasi: 21.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 МАСТЕР\n\n🏢 \"lifetime Stones\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Chust tumani\n\n👥 Bo'sh o'rinlar: 2 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1–3 yil\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: BOYXONOVA ADASHOY\n+998945751770\n\n🗓 E'lon sanasi: 21.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -18009,14 +18019,19 @@
      "type": "phone_number"
     },
     {
-     "offset": 343,
-     "length": 29,
+     "offset": 339,
+     "length": 36,
      "type": "bold"
     },
     {
-     "offset": 376,
+     "offset": 375,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 375,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -18087,9 +18102,9 @@
   "namangan"
  ],
  "stats": {
-  "time": "21.12.2026 13:43",
-  "scanned": 52,
-  "sent": 3,
+  "time": "21.12.2026 13:49",
+  "scanned": 0,
+  "sent": 0,
   "errors": 0,
   "total_sent": 337
  },
