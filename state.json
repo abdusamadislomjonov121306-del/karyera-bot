@@ -1,5 +1,5 @@
 {
- "last_id": 151832,
+ "last_id": 151963,
  "offset": 596550867,
  "posts": {
   "116336": {
@@ -17883,6 +17883,168 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "151846": {
+   "msg_id": 1222,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 TA'LIM TASHKILOTLARI FARROSHI\n\n🏢 \"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 28-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: SOQIMATOVA AZIZA NEMATJANOVNA\n+998885918386\n\n🗓 E'lon sanasi: 21.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 392,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 440,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 473,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 151846,
+    "url": "https://osonish.uz/vacancies/151846",
+    "kasb": "Ta'lim tashkilotlari farroshi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Ayol",
+    "address": "Наманганский район, городской посёлок Ташбулак, махаллинский сход граждан Катта Тошбулок",
+    "title": "Ta'lim tashkilotlari farroshi",
+    "org": "\"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 28-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Namangan tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Soqimatova Aziza Nematjanovna",
+    "hr_phone": "+998 88 591 83 86",
+    "date": "21.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "151951": {
+   "msg_id": 1223,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 AVTOTRANSPORT VOSITALARIGA TEXNIK XIZMAT KO'RSATISH, TA'MIRLASH VA EKSPLUATATSIYA QILISH BO'YICHA KASBIY TA'LIM TASHKILOTI O'QITUVCHISI\n\n🏢 \"yangiqo'rg'on Tuman 1-Son Texnikumi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Yangiqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: NISHONBAYEV NOZIRJON TURSUNBAYEVICH\n+998939166923\n\n🗓 E'lon sanasi: 21.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 135,
+     "type": "bold"
+    },
+    {
+     "offset": 463,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 511,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 544,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 151951,
+    "url": "https://osonish.uz/vacancies/151951",
+    "kasb": "Avtotransport vositalariga texnik xizmat ko'rsatish, ta'mirlash va ekspluatatsiya qilish bo'yicha kasbiy ta'lim tashkiloti o'qituvchisi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "ул. Чорток, 70, городской посёлок Янгикурган",
+    "title": "Avtotransport vositalariga texnik xizmat ko'rsatish, ta'mirlash va ekspluatatsiya qilish bo'yicha kasbiy ta'lim tashkiloti o'qituvchisi",
+    "org": "\"yangiqo'rg'on Tuman 1-Son Texnikumi\" Davlat Muassasasi",
+    "district": "Yangiqo'rg'on tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "NISHONBAYEV NOZIRJON TURSUNBAYEVICH",
+    "hr_phone": "+998 93 916 69 23",
+    "date": "21.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "151963": {
+   "msg_id": 1224,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 МАСТЕР\n\n🏢 \"lifetime Stones\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Chust tumani\n\n👥 Bo'sh o'rinlar: 2 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1–3 yil\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: BOYXONOVA ADASHOY\n+998945751770\n\n🗓 E'lon sanasi: 21.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 6,
+     "type": "bold"
+    },
+    {
+     "offset": 295,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 343,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 376,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 151963,
+    "url": "https://osonish.uz/vacancies/151963",
+    "kasb": "Turar joy va kommunal xo'jaligi ustasi (Xaus master)",
+    "slots": 2,
+    "experience": "1-3 yil",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "Oliy bakalavr",
+    "gender": "Erkak",
+    "address": "Chust , moshina bozor oldida",
+    "title": "МАСТЕР",
+    "org": "\"lifetime Stones\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Chust tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Boyxonova Adashoy",
+    "hr_phone": "+998 94 575 17 70",
+    "date": "21.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -17925,11 +18087,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "21.12.2026 13:36",
-  "scanned": 0,
-  "sent": 0,
+  "time": "21.12.2026 13:43",
+  "scanned": 52,
+  "sent": 3,
   "errors": 0,
-  "total_sent": 334
+  "total_sent": 337
  },
  "fails": {},
  "retry": {},
