@@ -1,5 +1,5 @@
 {
- "last_id": 152243,
+ "last_id": 152281,
  "offset": 596550877,
  "posts": {
   "116336": {
@@ -18060,6 +18060,168 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "152249": {
+   "msg_id": 1233,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 TA'LIM TASHKILOTLARI FARROSHI\n\n🏢 \"davlatobod Tumani Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 84-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Davlatobod tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 07:30–14:00\n\n📞 Bog'lanish: ABDULAZIZOVA OYDINA ABDULRASHID QIZI\n+998913679695\n\n🗓 E'lon sanasi: 21.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 458,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 506,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 539,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 152249,
+    "url": "https://osonish.uz/vacancies/152249",
+    "kasb": "Ta'lim tashkilotlari farroshi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1, 07:30 - 14:00",
+    "education": "",
+    "gender": "Ayol",
+    "address": "Davlatobod tuman Orzu MFY Obod ko'cha 261uy",
+    "title": "Ta'lim tashkilotlari farroshi",
+    "org": "\"davlatobod Tumani Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 84-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Davlatobod tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "ABDULAZIZOVA OYDINA ABDULRASHID QIZI",
+    "hr_phone": "+998 91 367 96 95",
+    "date": "21.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "152250": {
+   "msg_id": 1234,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 XO'JALIK MUDIRI\n\n🏢 \"davlatobod Tumani Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 52-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Davlatobod tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 2 000 000 dan 2 200 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: SOTIBOLDIYEVA MAVLUDA MUXTORJONOVNA\n+998934926121\n\n🗓 E'lon sanasi: 22.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 15,
+     "type": "bold"
+    },
+    {
+     "offset": 433,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 481,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 514,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 152250,
+    "url": "https://osonish.uz/vacancies/152250",
+    "kasb": "Xo'jalik mudiri",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "ул. Тинчлик, 50, Наманган",
+    "title": "Xo'jalik mudiri",
+    "org": "\"davlatobod Tumani Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 52-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Davlatobod tumani",
+    "salary": "2 000 000 dan 2 200 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "SOTIBOLDIYEVA MAVLUDA MUXTORJONOVNA",
+    "hr_phone": "+998 93 492 61 21",
+    "date": "22.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "152260": {
+   "msg_id": 1235,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 RUS TILI VA ADABIYOTI FANIDAN MAKTAB O'QITUVCHISI\n\n🏢 \"maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 4-Sonli Umumiy Turdagi Davlat Maktagacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: TOSHTEMIROVA NARGIZA BAXADIROVNA\n+998956161494\n\n🗓 E'lon sanasi: 22.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 49,
+     "type": "bold"
+    },
+    {
+     "offset": 436,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 484,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 517,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 152260,
+    "url": "https://osonish.uz/vacancies/152260",
+    "kasb": "Rus tili va adabiyoti fanidan maktab o'qituvchisi",
+    "slots": 1,
+    "experience": "1 yilgacha",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганская область, Папский район, махаллинский сход граждан Нуробод",
+    "title": "Rus tili va adabiyoti fanidan maktab o'qituvchisi",
+    "org": "\"maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 4-Sonli Umumiy Turdagi Davlat Maktagacha Ta'lim Tashkiloti\" Davlat Muassasasi",
+    "district": "Pop tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Toshtemirova Nargiza Baxadirovna",
+    "hr_phone": "+998 95 616 14 94",
+    "date": "22.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -18102,11 +18264,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "22.12.2026 10:11",
-  "scanned": 0,
-  "sent": 0,
+  "time": "22.12.2026 10:17",
+  "scanned": 18,
+  "sent": 3,
   "errors": 0,
-  "total_sent": 337
+  "total_sent": 340
  },
  "fails": {},
  "retry": {},
