@@ -1,6 +1,6 @@
 {
- "last_id": 152661,
- "offset": 596550892,
+ "last_id": 152683,
+ "offset": 596550894,
  "posts": {
   "116336": {
    "msg_id": 165,
@@ -18299,7 +18299,7 @@
   },
   "152444": {
    "msg_id": 1243,
-   "status": "pending",
+   "status": "posted",
    "variant": 0,
    "caption": "🎓 Inglis tili fani o'qituvchisi\n\n🏢 \"Namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 10-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: 2 500 000 so'mdan boshlab\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam, 08:00–14:00\n\n📞 Bog'lanish: ABDUGANIEVA ZARNIGOR\n+998942770747\n\n🗓 E'lon sanasi: 22.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
@@ -18397,8 +18397,8 @@
   "namangan"
  ],
  "stats": {
-  "time": "22.12.2026 19:38",
-  "scanned": 0,
+  "time": "22.12.2026 19:44",
+  "scanned": 7,
   "sent": 0,
   "errors": 0,
   "total_sent": 342
