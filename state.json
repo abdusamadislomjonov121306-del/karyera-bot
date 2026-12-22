@@ -1,6 +1,6 @@
 {
- "last_id": 152560,
- "offset": 596550890,
+ "last_id": 152611,
+ "offset": 596550892,
  "posts": {
   "116336": {
    "msg_id": 165,
@@ -18065,7 +18065,7 @@
    "msg_id": 1233,
    "status": "pending",
    "variant": 0,
-   "caption": "🎓 TA'LIM TASHKILOTLARI FARROSHI\n\n🏢 \"Davlatobod Tumani Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 84-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Davlatobod tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 07:30–14:00\n\n📞 Bog'lanish: ABDULAZIZOVA OYDINA ABDULRASHID QIZI\n+998913679695\n\n🗓 E'lon sanasi: 21.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 TA'LIM TASHKILOTLARI FARROSHI\n\n🏢 \"Davlatobod Tumani Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 84-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Davlatobod tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 07:30–14:00\n\n📞 Bog'lanish: ABDULAZIZOVA OYDINA ABDULRASHID QIZI\n+998913679695\n\n🗓 E'lon sanasi: 22.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -18397,8 +18397,8 @@
   "namangan"
  ],
  "stats": {
-  "time": "22.12.2026 16:25",
-  "scanned": 0,
+  "time": "22.12.2026 16:32",
+  "scanned": 29,
   "sent": 0,
   "errors": 0,
   "total_sent": 342
