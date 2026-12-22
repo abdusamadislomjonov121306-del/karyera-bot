@@ -1,5 +1,5 @@
 {
- "last_id": 152394,
+ "last_id": 152469,
  "offset": 596550885,
  "posts": {
   "116336": {
@@ -18237,6 +18237,114 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "152439": {
+   "msg_id": 1242,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 MAKTABGACHA TA'LIM TASHKILOTI MUSIQA RAHBARI\n\n🏢 \"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 10-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: O'rta-maxsus\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 1 500 000 so'mdan boshlab\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam, 08:00–16:00\n\n📞 Bog'lanish: ABDUGANIEVA ZARNIGOR\n+998942770747\n\n🗓 E'lon sanasi: 22.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 44,
+     "type": "bold"
+    },
+    {
+     "offset": 454,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 502,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 535,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 152439,
+    "url": "https://osonish.uz/vacancies/152439",
+    "kasb": "Maktabgacha ta'lim tashkiloti musiqa rahbari",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2, 08:00 - 16:00",
+    "education": "O'rta-maxsus",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганский район, населённый пункт Ханабад, махаллинский сход граждан Хонобод, улица Янгийул, 69",
+    "title": "Maktabgacha ta'lim tashkiloti musiqa rahbari",
+    "org": "\"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 10-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi",
+    "district": "Namangan tumani",
+    "salary": "1 500 000 so'mdan boshlab",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "ABDUGANIEVA ZARNIGOR",
+    "hr_phone": "+998 94 277 07 47",
+    "date": "22.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "152444": {
+   "msg_id": 1243,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 ИНГЛИЗ ТИЛИ ФАНИ ЎҚИТУВЧИСИ\n\n🏢 \"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 10-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: 2 500 000 so'mdan boshlab\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam, 08:00–14:00\n\n📞 Bog'lanish: ABDUGANIEVA ZARNIGOR\n+998942770747\n\n🗓 E'lon sanasi: 22.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 27,
+     "type": "bold"
+    },
+    {
+     "offset": 433,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 481,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 514,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 152444,
+    "url": "https://osonish.uz/vacancies/152444",
+    "kasb": "Xorijiy tillar fanidan qo'shimcha ta'lim o'qituvchisi",
+    "slots": 1,
+    "experience": "1 yilgacha",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2, 08:00 - 14:00",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганский район, населённый пункт Ханабад, махаллинский сход граждан Хонобод, улица Янгийул, 69",
+    "title": "Инглиз тили фани ўқитувчиси",
+    "org": "\"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 10-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi",
+    "district": "Namangan tumani",
+    "salary": "2 500 000 so'mdan boshlab",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "ABDUGANIEVA ZARNIGOR",
+    "hr_phone": "+998 94 277 07 47",
+    "date": "22.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -18279,11 +18387,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "22.12.2026 14:29",
-  "scanned": 0,
-  "sent": 0,
+  "time": "22.12.2026 14:36",
+  "scanned": 42,
+  "sent": 2,
   "errors": 0,
-  "total_sent": 340
+  "total_sent": 342
  },
  "fails": {},
  "retry": {},
