@@ -1,6 +1,6 @@
 {
  "last_id": 152281,
- "offset": 596550877,
+ "offset": 596550883,
  "posts": {
   "116336": {
    "msg_id": 165,
@@ -18065,7 +18065,7 @@
    "msg_id": 1233,
    "status": "pending",
    "variant": 0,
-   "caption": "🎓 TA'LIM TASHKILOTLARI FARROSHI\n\n🏢 \"davlatobod Tumani Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 84-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Davlatobod tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 07:30–14:00\n\n📞 Bog'lanish: ABDULAZIZOVA OYDINA ABDULRASHID QIZI\n+998913679695\n\n🗓 E'lon sanasi: 21.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 TA'LIM TASHKILOTLARI FARROSHI\n\n🏢 \"Davlatobod Tumani Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 84-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Davlatobod tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 07:30–14:00\n\n📞 Bog'lanish: ABDULAZIZOVA OYDINA ABDULRASHID QIZI\n+998913679695\n\n🗓 E'lon sanasi: 21.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -18073,19 +18073,24 @@
      "type": "bold"
     },
     {
-     "offset": 458,
+     "offset": 381,
      "length": 13,
      "type": "phone_number"
     },
     {
-     "offset": 506,
-     "length": 29,
+     "offset": 424,
+     "length": 37,
      "type": "bold"
     },
     {
-     "offset": 539,
+     "offset": 461,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 461,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -18119,7 +18124,7 @@
    "msg_id": 1234,
    "status": "pending",
    "variant": 0,
-   "caption": "🎓 XO'JALIK MUDIRI\n\n🏢 \"davlatobod Tumani Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 52-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Davlatobod tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 2 000 000 dan 2 200 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: SOTIBOLDIYEVA MAVLUDA MUXTORJONOVNA\n+998934926121\n\n🗓 E'lon sanasi: 22.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 XO'JALIK MUDIRI\n\n🏢 \"Davlatobod Tumani Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 52-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Davlatobod tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n💰 Maosh: 2 000 000 dan 2 200 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: SOTIBOLDIYEVA MAVLUDA MUXTORJONOVNA\n+998934926121\n\n🗓 E'lon sanasi: 22.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -18127,19 +18132,24 @@
      "type": "bold"
     },
     {
-     "offset": 433,
+     "offset": 379,
      "length": 13,
      "type": "phone_number"
     },
     {
-     "offset": 481,
-     "length": 29,
+     "offset": 423,
+     "length": 36,
      "type": "bold"
     },
     {
-     "offset": 514,
+     "offset": 459,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 459,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -18173,7 +18183,7 @@
    "msg_id": 1235,
    "status": "pending",
    "variant": 0,
-   "caption": "🎓 RUS TILI VA ADABIYOTI FANIDAN MAKTAB O'QITUVCHISI\n\n🏢 \"maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 4-Sonli Umumiy Turdagi Davlat Maktagacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: TOSHTEMIROVA NARGIZA BAXADIROVNA\n+998956161494\n\n🗓 E'lon sanasi: 22.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 RUS TILI VA ADABIYOTI FANIDAN MAKTAB O'QITUVCHISI\n\n🏢 \"Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 4-Sonli Umumiy Turdagi Davlat Maktagacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: TOSHTEMIROVA NARGIZA BAXADIROVNA\n+998956161494\n\n🗓 E'lon sanasi: 22.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -18186,14 +18196,19 @@
      "type": "phone_number"
     },
     {
-     "offset": 484,
-     "length": 29,
+     "offset": 479,
+     "length": 37,
      "type": "bold"
     },
     {
-     "offset": 517,
+     "offset": 516,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 516,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -18264,7 +18279,7 @@
   "namangan"
  ],
  "stats": {
-  "time": "22.12.2026 10:43",
+  "time": "22.12.2026 10:50",
   "scanned": 0,
   "sent": 0,
   "errors": 0,
