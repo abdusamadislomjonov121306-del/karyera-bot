@@ -1,5 +1,5 @@
 {
- "last_id": 152870,
+ "last_id": 152913,
  "offset": 596550896,
  "posts": {
   "116336": {
@@ -18355,6 +18355,60 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "152885": {
+   "msg_id": 1250,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 TA'LIM TASHKILOTLARI FARROSHI\n\n🏢 \"davlatobod Tumani Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 84-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Davlatobod tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 07:30–14:30\n\n📞 Bog'lanish: ABDULAZIZOVA OYDINA ABDULRASHID QIZI\n+998913679695\n\n🗓 E'lon sanasi: 23.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 458,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 506,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 539,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 152885,
+    "url": "https://osonish.uz/vacancies/152885",
+    "kasb": "Ta'lim tashkilotlari farroshi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1, 07:30 - 14:30",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "Davlatobod tuman Orzu MFY Obod ko'cha 261uy",
+    "title": "Ta'lim tashkilotlari farroshi",
+    "org": "\"davlatobod Tumani Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 84-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Davlatobod tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "ABDULAZIZOVA OYDINA ABDULRASHID QIZI",
+    "hr_phone": "+998 91 367 96 95",
+    "date": "23.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -18397,11 +18451,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "23.12.2026 12:04",
-  "scanned": 62,
-  "sent": 0,
+  "time": "23.12.2026 12:11",
+  "scanned": 20,
+  "sent": 1,
   "errors": 0,
-  "total_sent": 342
+  "total_sent": 343
  },
  "fails": {},
  "retry": {},
