@@ -18613,9 +18613,9 @@
   "namangan"
  ],
  "stats": {
-  "time": "23.12.2026 17:20",
-  "scanned": 31,
-  "sent": 1,
+  "time": "23.12.2026 17:26",
+  "scanned": 0,
+  "sent": 0,
   "errors": 0,
   "total_sent": 346
  },
