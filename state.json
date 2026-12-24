@@ -1,6 +1,6 @@
 {
  "last_id": 153187,
- "offset": 596550896,
+ "offset": 596550900,
  "posts": {
   "116336": {
    "msg_id": 165,
@@ -18358,9 +18358,9 @@
   },
   "152885": {
    "msg_id": 1250,
-   "status": "pending",
+   "status": "rejected",
    "variant": 0,
-   "caption": "🎓 TA'LIM TASHKILOTLARI FARROSHI\n\n🏢 \"davlatobod Tumani Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 84-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Davlatobod tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 07:30–14:30\n\n📞 Bog'lanish: ABDULAZIZOVA OYDINA ABDULRASHID QIZI\n+998913679695\n\n🗓 E'lon sanasi: 23.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "caption": "🎓 TA'LIM TASHKILOTLARI FARROSHI\n\n🏢 \"Davlatobod Tumani Maktabgacha Va Maktab Ta'limi Bo'limi Tasarrufidagi 84-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Davlatobod tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 07:30–14:30\n\n📞 Bog'lanish: ABDULAZIZOVA OYDINA ABDULRASHID QIZI\n+998913679695\n\n🗓 E'lon sanasi: 23.12.2026\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
     {
      "offset": 3,
@@ -18368,19 +18368,24 @@
      "type": "bold"
     },
     {
-     "offset": 458,
+     "offset": 404,
      "length": 13,
      "type": "phone_number"
     },
     {
-     "offset": 506,
-     "length": 29,
+     "offset": 447,
+     "length": 37,
      "type": "bold"
     },
     {
-     "offset": 539,
+     "offset": 484,
      "length": 30,
      "type": "url"
+    },
+    {
+     "offset": 484,
+     "length": 30,
+     "type": "bold"
     }
    ],
    "v": {
@@ -18412,7 +18417,7 @@
   },
   "153045": {
    "msg_id": 1251,
-   "status": "pending",
+   "status": "rejected",
    "variant": 0,
    "caption": "🎓 SUPURUVCHI\n\n🏢 \"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 14-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: RAZZOQOVA NOZIMA\n+998773957295\n\n🗓 E'lon sanasi: 23.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
    "entities": [
@@ -18613,7 +18618,7 @@
   "namangan"
  ],
  "stats": {
-  "time": "24.12.2026 09:34",
+  "time": "24.12.2026 09:41",
   "scanned": 0,
   "sent": 0,
   "errors": 0,
