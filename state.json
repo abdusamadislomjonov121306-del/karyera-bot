@@ -1,5 +1,5 @@
 {
- "last_id": 153309,
+ "last_id": 153432,
  "offset": 596550906,
  "posts": {
   "116336": {
@@ -18628,8 +18628,8 @@
   "namangan"
  ],
  "stats": {
-  "time": "24.12.2026 14:56",
-  "scanned": 0,
+  "time": "24.12.2026 15:03",
+  "scanned": 17,
   "sent": 0,
   "errors": 0,
   "total_sent": 346
