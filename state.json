@@ -1,5 +1,5 @@
 {
- "last_id": 153824,
+ "last_id": 153939,
  "offset": 596550907,
  "posts": {
   "116336": {
@@ -18640,6 +18640,114 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "153842": {
+   "msg_id": 1261,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 CHET TILI FANIDAN MAKTAB O'QITUVCHISI\n\n🏢 \"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 20-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 3 000 000 so'mdan boshlab\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam\n\n📞 Bog'lanish: MAMADUMAROVA SHOXISTA BEKMIRZAYEVNA\n+998945964464\n\n🗓 E'lon sanasi: 25.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 37,
+     "type": "bold"
+    },
+    {
+     "offset": 441,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 489,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 522,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 153842,
+    "url": "https://osonish.uz/vacancies/153842",
+    "kasb": "Chet tili fanidan maktab o'qituvchisi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганский район, населённый пункт Кичик-Ташбулак, улица Богзор, 320",
+    "title": "Chet tili fanidan maktab o'qituvchisi",
+    "org": "\"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 20-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Namangan tumani",
+    "salary": "3 000 000 so'mdan boshlab",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "MAMADUMAROVA SHOXISTA BEKMIRZAYEVNA",
+    "hr_phone": "+998 94 596 44 64",
+    "date": "25.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "153935": {
+   "msg_id": 1262,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 NAZORATCHI\n\n🏢 \"pop Mo'rikon Xizmati\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 50 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: YUNUSOVA GULNOZA\n+998948115171\n\n🗓 E'lon sanasi: 25.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 10,
+     "type": "bold"
+    },
+    {
+     "offset": 308,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 356,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 389,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 153935,
+    "url": "https://osonish.uz/vacancies/153935",
+    "kasb": "Yordamchi ishchi",
+    "slots": 50,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "наманган вилояти Поп туман А.Навоий МФЙ",
+    "title": "Nazoratchi",
+    "org": "\"pop Mo'rikon Xizmati\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Pop tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Yunusova Gulnoza",
+    "hr_phone": "+998 94 811 51 71",
+    "date": "25.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -18682,11 +18790,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "25.12.2026 15:11",
-  "scanned": 0,
-  "sent": 0,
+  "time": "25.12.2026 15:17",
+  "scanned": 40,
+  "sent": 2,
   "errors": 0,
-  "total_sent": 347
+  "total_sent": 349
  },
  "fails": {},
  "retry": {},
