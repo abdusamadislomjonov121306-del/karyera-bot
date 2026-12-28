@@ -1,5 +1,5 @@
 {
- "last_id": 154185,
+ "last_id": 154255,
  "offset": 596550912,
  "posts": {
   "116336": {
@@ -18748,6 +18748,114 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "154231": {
+   "msg_id": 1265,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 CHET TILI FANIDAN MAKTAB O'QITUVCHISI\n\n🏢 \"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 22-Sonli Ayrim Fanlar Chuqur O'qitiladigan Sinflari Mavjud Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 2 500 000 dan 3 000 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: 08:00 - 16:00\n\n📞 Bog'lanish: NURIDDINOVA SHIRMONXON XASANBOYQIZI\n+998938323737\n\n🗓 E'lon sanasi: 28.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 37,
+     "type": "bold"
+    },
+    {
+     "offset": 480,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 528,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 561,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 154231,
+    "url": "https://osonish.uz/vacancies/154231",
+    "kasb": "Chet tili fanidan maktab o'qituvchisi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "08:00 - 16:00",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганский район, городской посёлок Ташбулак, махаллинский сход граждан Катта Тошбулок",
+    "title": "Chet tili fanidan maktab o'qituvchisi",
+    "org": "\"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 22-Sonli Ayrim Fanlar Chuqur O'qitiladigan Sinflari Mavjud Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Namangan tumani",
+    "salary": "2 500 000 dan 3 000 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Nuriddinova Shirmonxon Xasanboyqizi",
+    "hr_phone": "+998 93 832 37 37",
+    "date": "28.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "154232": {
+   "msg_id": 1266,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 KELAJAK MARKAZINING UMUMIY O'RTA TA'LIM MUASSASASIDAGI MAKTAB MASLAHATCHISI\n\n🏢 \"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 22-Sonli Ayrim Fanlar Chuqur O'qitiladigan Sinflari Mavjud Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1–3 yil\n\n💰 Maosh: 5 500 000 dan 6 000 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 08:00–17:00\n\n📞 Bog'lanish: NURIDDINOVA SHIRMONXON XASANBOYQIZI\n+998938323737\n\n🗓 E'lon sanasi: 28.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 75,
+     "type": "bold"
+    },
+    {
+     "offset": 542,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 590,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 623,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 154232,
+    "url": "https://osonish.uz/vacancies/154232",
+    "kasb": "Muassasalar, tashkilotlar va korxonalar rahbarlarining maslahatchisi",
+    "slots": 1,
+    "experience": "1-3 yil",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1, 08:00 - 17:00",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганский район, городской посёлок Ташбулак, махаллинский сход граждан Катта Тошбулок",
+    "title": "Kelajak markazining umumiy o'rta ta'lim muassasasidagi maktab maslahatchisi",
+    "org": "\"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 22-Sonli Ayrim Fanlar Chuqur O'qitiladigan Sinflari Mavjud Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Namangan tumani",
+    "salary": "5 500 000 dan 6 000 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Nuriddinova Shirmonxon Xasanboyqizi",
+    "hr_phone": "+998 93 832 37 37",
+    "date": "28.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -18790,11 +18898,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "28.12.2026 10:13",
-  "scanned": 0,
-  "sent": 0,
+  "time": "28.12.2026 10:19",
+  "scanned": 37,
+  "sent": 2,
   "errors": 0,
-  "total_sent": 349
+  "total_sent": 351
  },
  "fails": {},
  "retry": {},
