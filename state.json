@@ -1,5 +1,5 @@
 {
- "last_id": 154566,
+ "last_id": 154678,
  "offset": 596550914,
  "posts": {
   "116336": {
@@ -18856,6 +18856,276 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "154572": {
+   "msg_id": 1267,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 TARBIYACHI\n\n🏢 \"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 9-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 1 100 000 dan 1 600 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam, 08:00–17:00\n\n📞 Bog'lanish: HUSHNAZAROVA MUHAYO\n+998993621586\n\n🗓 E'lon sanasi: 28.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 10,
+     "type": "bold"
+    },
+    {
+     "offset": 425,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 473,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 506,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 154572,
+    "url": "https://osonish.uz/vacancies/154572",
+    "kasb": "Tarbiyachi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2, 08:00 - 17:00",
+    "education": "",
+    "gender": "Ayol",
+    "address": "Namangan tumani Chagir MFY",
+    "title": "Tarbiyachi",
+    "org": "\"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 9-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi",
+    "district": "Namangan tumani",
+    "salary": "1 100 000 dan 1 600 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Hushnazarova Muhayo",
+    "hr_phone": "+998 99 362 15 86",
+    "date": "28.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "154573": {
+   "msg_id": 1268,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 TA'LIM TASHKILOTLARI FARROSHI\n\n🏢 \"to'raqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 49-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, To'raqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 1 000 000 dan 1 200 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 08:00–17:00\n\n📞 Bog'lanish: ERGASHEVA ZILOLA MUXIBULLAYEVNA\n+998945019007\n\n🗓 E'lon sanasi: 28.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 477,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 525,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 558,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 154573,
+    "url": "https://osonish.uz/vacancies/154573",
+    "kasb": "Ta'lim tashkilotlari farroshi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1, 08:00 - 17:00",
+    "education": "",
+    "gender": "Ayol",
+    "address": "Наманганская область, Туракурганский район, махаллинский сход граждан Паст Найманча, улица Мажнунтол, 124",
+    "title": "Ta'lim tashkilotlari farroshi",
+    "org": "\"to'raqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 49-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "To'raqo'rg'on tumani",
+    "salary": "1 000 000 dan 1 200 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Ergasheva Zilola Muxibullayevna",
+    "hr_phone": "+998 94 501 90 07",
+    "date": "28.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "154588": {
+   "msg_id": 1269,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 MUASSASALAR, TASHKILOTLAR VA KORXONALAR RAHBARLARINING MASLAHATCHISI\n\n🏢 \"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 44-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: IRISBOYEV DOVRONBEK SHERALIYEVICH\n+998507124114\n\n🗓 E'lon sanasi: 28.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 68,
+     "type": "bold"
+    },
+    {
+     "offset": 446,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 494,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 527,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 154588,
+    "url": "https://osonish.uz/vacancies/154588",
+    "kasb": "Muassasalar, tashkilotlar va korxonalar rahbarlarining maslahatchisi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганская область, Папский район",
+    "title": "Muassasalar, tashkilotlar va korxonalar rahbarlarining maslahatchisi",
+    "org": "\"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 44-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Pop tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "IRISBOYEV DOVRONBEK SHERALIYEVICH",
+    "hr_phone": "+998 50 712 41 14",
+    "date": "28.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "154626": {
+   "msg_id": 1270,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 MUSIQA RAHBARI\n\n🏢 \"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 1-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 1 100 000 dan 1 500 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam, 08:00–13:00\n\n📞 Bog'lanish: АБИДОВА БУЗАХРО АБДУГАППАРОВНА\n+998913466217\n\n🗓 E'lon sanasi: 28.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 14,
+     "type": "bold"
+    },
+    {
+     "offset": 440,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 488,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 521,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 154626,
+    "url": "https://osonish.uz/vacancies/154626",
+    "kasb": "Musiqa rahbari",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2, 08:00 - 13:00",
+    "education": "",
+    "gender": "Ayol",
+    "address": "Наманганский район, городской посёлок Ташбулак, махаллинский сход граждан Муллакудинг",
+    "title": "Musiqa rahbari",
+    "org": "\"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 1-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi",
+    "district": "Namangan tumani",
+    "salary": "1 100 000 dan 1 500 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Абидова Бузахро Абдугаппаровна",
+    "hr_phone": "+998 91 346 62 17",
+    "date": "28.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "154678": {
+   "msg_id": 1271,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 MASLAHATCHI\n\n🏢 \"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 49-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Pop tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 08:00–16:00\n\n📞 Bog'lanish: POZILOVA DILOBARXON TURGUNBAYEVNA\n+998994388068\n\n🗓 E'lon sanasi: 28.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 11,
+     "type": "bold"
+    },
+    {
+     "offset": 421,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 469,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 502,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 154678,
+    "url": "https://osonish.uz/vacancies/154678",
+    "kasb": "Kasbga yo'naltirish bo'yicha maslahatchi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1, 08:00 - 16:00",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "Иттифоқ МФЙ, Оқ тулпор кучаси, 1-уй",
+    "title": "maslahatchi",
+    "org": "\"pop Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 49-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Pop tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "POZILOVA DILOBARXON TURGUNBAYEVNA",
+    "hr_phone": "+998 99 438 80 68",
+    "date": "28.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -18898,11 +19168,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "28.12.2026 15:41",
-  "scanned": 0,
-  "sent": 0,
+  "time": "28.12.2026 15:48",
+  "scanned": 58,
+  "sent": 5,
   "errors": 0,
-  "total_sent": 351
+  "total_sent": 356
  },
  "fails": {},
  "retry": {},
