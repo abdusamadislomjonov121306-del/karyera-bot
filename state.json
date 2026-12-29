@@ -1,5 +1,5 @@
 {
- "last_id": 154803,
+ "last_id": 154903,
  "offset": 596550923,
  "posts": {
   "116336": {
@@ -19342,6 +19342,119 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "154810": {
+   "msg_id": 1276,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 FOLKLOR-ETNOGRAFIK ANSAMBLI XONANDA (SOZANDA)SI\n\n🏢 \"davlatobod Tumani 7-Son \"turon\" Madaniyat Markazi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Davlatobod tumani\n\n👥 Bo'sh o'rinlar: 2 ta\n\n🎓 Ma'lumot: Oliy bakalavr\n\n⏳ Tajriba: 1 yilgacha\n\n💰 Maosh: 2 500 000 dan 3 000 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 08:00–17:00\n\n📞 Bog'lanish: DADABAYEVA MUXAYO ABDUJABBOROVNA\n+998939445614\n\n🗓 E'lon sanasi: 29.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 47,
+     "type": "bold"
+    },
+    {
+     "offset": 434,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 482,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 515,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 154810,
+    "url": "https://osonish.uz/vacancies/154810",
+    "kasb": "Folklor-etnografik ansambli xonanda (sozanda)si",
+    "slots": 2,
+    "experience": "1 yilgacha",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1, 08:00 - 17:00",
+    "education": "Oliy bakalavr",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманган, махаллинский сход граждан Элабод, улица Навоий, 16",
+    "title": "Folklor-etnografik ansambli xonanda (sozanda)si",
+    "org": "\"davlatobod Tumani 7-Son \"turon\" Madaniyat Markazi\" Davlat Muassasasi",
+    "district": "Davlatobod tumani",
+    "salary": "2 500 000 dan 3 000 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "DADABAYEVA MUXAYO ABDUJABBOROVNA",
+    "hr_phone": "+998 93 944 56 14",
+    "date": "29.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "154845": {
+   "msg_id": 1277,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 OSHPAZ\n\n🏢 Тиббиет Ходимлари Касаба Уюшмаси\n\n📍 Namangan viloyati, Mingbuloq tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 1 500 000 dan 4 000 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam, 09:00–18:00\n\n📞 Bog'lanish: osonish.uz orqali — https://osonish.uz/vacancies/154845\n\n🗓 E'lon sanasi: 29.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 6,
+     "type": "bold"
+    },
+    {
+     "offset": 325,
+     "length": 10,
+     "type": "url"
+    },
+    {
+     "offset": 345,
+     "length": 35,
+     "type": "url"
+    },
+    {
+     "offset": 415,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 448,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 154845,
+    "url": "https://osonish.uz/vacancies/154845",
+    "kasb": "Oshpaz",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2, 09:00 - 18:00",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "",
+    "title": "Oshpaz",
+    "org": "Тиббиет Ходимлари Касаба Уюшмаси",
+    "district": "Mingbuloq tumani",
+    "salary": "1 500 000 dan 4 000 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "",
+    "hr_phone": "",
+    "date": "29.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -19384,11 +19497,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "29.12.2026 11:03",
-  "scanned": 0,
-  "sent": 0,
+  "time": "29.12.2026 11:09",
+  "scanned": 33,
+  "sent": 2,
   "errors": 0,
-  "total_sent": 360
+  "total_sent": 362
  },
  "fails": {},
  "retry": {},
