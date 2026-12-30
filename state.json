@@ -1,5 +1,5 @@
 {
- "last_id": 155625,
+ "last_id": 155722,
  "offset": 596550928,
  "posts": {
   "116336": {
@@ -20000,6 +20000,276 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "155626": {
+   "msg_id": 1291,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 JISMONIY TARBIYA BO'YICHA YO'RIQCHI\n\n🏢 \"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 16-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 1 000 000 dan 1 500 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam, 08:00–13:00\n\n📞 Bog'lanish: MO'MINOVA XAMROXON\n+998934083388\n\n🗓 E'lon sanasi: 30.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 35,
+     "type": "bold"
+    },
+    {
+     "offset": 450,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 498,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 531,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 155626,
+    "url": "https://osonish.uz/vacancies/155626",
+    "kasb": "Jismoniy tarbiya bo'yicha yo'riqchi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2, 08:00 - 13:00",
+    "education": "",
+    "gender": "Ayol",
+    "address": "Namangan tuman Katt toshbuloq mfy istiqlolkuchasi2uy",
+    "title": "Jismoniy tarbiya bo'yicha yo'riqchi",
+    "org": "\"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 16-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi",
+    "district": "Namangan tumani",
+    "salary": "1 000 000 dan 1 500 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Mo'minova Xamroxon",
+    "hr_phone": "+998 93 408 33 88",
+    "date": "30.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "155650": {
+   "msg_id": 1292,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 CHET TILI FANIDAN MAKTAB O'QITUVCHISI\n\n🏢 \"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 5-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 1 000 000 dan 1 500 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 08:00–14:00\n\n📞 Bog'lanish: JABBAROV A\n+998945018900\n\n🗓 E'lon sanasi: 30.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 37,
+     "type": "bold"
+    },
+    {
+     "offset": 434,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 482,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 515,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 155650,
+    "url": "https://osonish.uz/vacancies/155650",
+    "kasb": "Chet tili fanidan maktab o'qituvchisi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1, 08:00 - 14:00",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганский район, махаллинский сход граждан Улмас",
+    "title": "Chet tili fanidan maktab o'qituvchisi",
+    "org": "\"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 5-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Namangan tumani",
+    "salary": "1 000 000 dan 1 500 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Jabbarov A",
+    "hr_phone": "+998 94 501 89 00",
+    "date": "30.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "155678": {
+   "msg_id": 1293,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 CHET TILI FANIDAN MAKTAB O'QITUVCHISI\n\n🏢 \"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 6-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 08:00–12:00\n\n📞 Bog'lanish: UMAROVA D\n+998993740988\n\n🗓 E'lon sanasi: 30.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 37,
+     "type": "bold"
+    },
+    {
+     "offset": 411,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 459,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 492,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 155678,
+    "url": "https://osonish.uz/vacancies/155678",
+    "kasb": "Chet tili fanidan maktab o'qituvchisi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1, 08:00 - 12:00",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "Namangan viloyati Namangan tumani Qumqo'rg'onQFYBektemerko'cha",
+    "title": "Chet tili fanidan maktab o'qituvchisi",
+    "org": "\"namangan Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 6-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Namangan tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Umarova D",
+    "hr_phone": "+998 99 374 09 88",
+    "date": "30.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "155696": {
+   "msg_id": 1294,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 YORDAMCHI ISHCHI\n\n🏢 \"sherobod Axsikent\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Mingbuloq tumani\n\n👥 Bo'sh o'rinlar: 10 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: AHMEDOV NODIR\n+998937280478\n\n🗓 E'lon sanasi: 30.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 16,
+     "type": "bold"
+    },
+    {
+     "offset": 314,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 362,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 395,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 155696,
+    "url": "https://osonish.uz/vacancies/155696",
+    "kasb": "Yordamchi ishchi",
+    "slots": 10,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганская область, Мингбулакский район, махаллинский сход граждан Мустакиллик, улица А. Каримов, 15/2",
+    "title": "Yordamchi ishchi",
+    "org": "\"sherobod Axsikent\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Mingbuloq tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "ahmedov nodir",
+    "hr_phone": "+998 93 728 04 78",
+    "date": "30.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "155718": {
+   "msg_id": 1295,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 BINO TOZALOVCHI AYOL\n\n🏢 \"mingbuloq Ishonch Avtotransport\" Mas'uliyati Cheklangan Jamiyat\n\n📍 Namangan viloyati, Mingbuloq tumani\n\n👥 Bo'sh o'rinlar: 10 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: Kelishiladi\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: ALIYEV VALIJON\n+998936121175\n\n🗓 E'lon sanasi: 30.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 20,
+     "type": "bold"
+    },
+    {
+     "offset": 333,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 381,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 414,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 155718,
+    "url": "https://osonish.uz/vacancies/155718",
+    "kasb": "Bino tozalovchi ayol",
+    "slots": 10,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "Ташкент, Центральный парк города Ташкента имени Мирзо Улугбека",
+    "title": "Bino tozalovchi ayol",
+    "org": "\"mingbuloq Ishonch Avtotransport\" Mas'uliyati Cheklangan Jamiyat",
+    "district": "Mingbuloq tumani",
+    "salary": "Kelishiladi",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "aliyev valijon",
+    "hr_phone": "+998 93 612 11 75",
+    "date": "30.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -20043,11 +20313,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "30.12.2026 13:31",
-  "scanned": 58,
-  "sent": 2,
+  "time": "30.12.2026 13:37",
+  "scanned": 14,
+  "sent": 5,
   "errors": 0,
-  "total_sent": 372
+  "total_sent": 377
  },
  "fails": {},
  "retry": {},
