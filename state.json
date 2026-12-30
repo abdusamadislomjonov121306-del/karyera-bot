@@ -1,5 +1,5 @@
 {
- "last_id": 155422,
+ "last_id": 155493,
  "offset": 596550928,
  "posts": {
   "116336": {
@@ -19833,6 +19833,65 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "155434": {
+   "msg_id": 1288,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 KIR YUVUVCHI (KIRXONA XODIMI)\n\n🏢 \"to'raqo'rg'on Tuman 11-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Namangan viloyati, To'raqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 1 000 000 dan 1 200 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: osonish.uz orqali — https://osonish.uz/vacancies/155434\n\n🗓 E'lon sanasi: 30.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 373,
+     "length": 10,
+     "type": "url"
+    },
+    {
+     "offset": 393,
+     "length": 35,
+     "type": "url"
+    },
+    {
+     "offset": 463,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 496,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 155434,
+    "url": "https://osonish.uz/vacancies/155434",
+    "kasb": "Kir yuvuvchi (kirxona xodimi)",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "",
+    "title": "Kir yuvuvchi (kirxona xodimi)",
+    "org": "\"to'raqo'rg'on Tuman 11-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi",
+    "district": "To'raqo'rg'on tumani",
+    "salary": "1 000 000 dan 1 200 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "",
+    "hr_phone": "",
+    "date": "30.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -19876,11 +19935,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "30.12.2026 11:34",
-  "scanned": 18,
-  "sent": 0,
+  "time": "30.12.2026 11:40",
+  "scanned": 16,
+  "sent": 1,
   "errors": 0,
-  "total_sent": 369
+  "total_sent": 370
  },
  "fails": {},
  "retry": {},
