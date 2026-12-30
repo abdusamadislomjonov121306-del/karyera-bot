@@ -1,5 +1,5 @@
 {
- "last_id": 155261,
+ "last_id": 155381,
  "offset": 596550928,
  "posts": {
   "116336": {
@@ -19455,6 +19455,384 @@
     "region": "Namangan viloyati",
     "is_region": true
    }
+  },
+  "155299": {
+   "msg_id": 1281,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 VRACH NEONOTOLOG\n\n🏢 Namangan Tuman Tibbiyot Birlashmasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 2 500 000 so'mdan boshlab\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: 08:00 - 16:00\n\n📞 Bog'lanish: ТУРГУНОВ САДРИДДИН УМАРАЛИЕВИЧ\n+998505856970\n\n🗓 E'lon sanasi: 30.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 16,
+     "type": "bold"
+    },
+    {
+     "offset": 311,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 359,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 392,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 155299,
+    "url": "https://osonish.uz/vacancies/155299",
+    "kasb": "Umumiy amaliyot shifokori",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "08:00 - 16:00",
+    "education": "",
+    "gender": "Ayol",
+    "address": "Наманганский район, городской посёлок Ташбулак, махаллинский сход граждан Катта Тошбулок",
+    "title": "Vrach neonotolog",
+    "org": "Namangan Tuman Tibbiyot Birlashmasi",
+    "district": "Namangan tumani",
+    "salary": "2 500 000 so'mdan boshlab",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Тургунов Садриддин Умаралиевич",
+    "hr_phone": "+998 50 585 69 70",
+    "date": "30.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "155300": {
+   "msg_id": 1282,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 UMUMIY AMALIYOT HAMSHIRASI\n\n🏢 Namangan Tuman Tibbiyot Birlashmasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 2 000 000 so'mdan boshlab\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: 08:00 - 16:00\n\n📞 Bog'lanish: ТУРГУНОВ САДРИДДИН УМАРАЛИЕВИЧ\n+998505856970\n\n🗓 E'lon sanasi: 30.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 26,
+     "type": "bold"
+    },
+    {
+     "offset": 321,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 369,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 402,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 155300,
+    "url": "https://osonish.uz/vacancies/155300",
+    "kasb": "Umumiy amaliyot tibbiyot hamshirasi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "08:00 - 16:00",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганский район, городской посёлок Ташбулак, махаллинский сход граждан Катта Тошбулок",
+    "title": "Umumiy amaliyot hamshirasi",
+    "org": "Namangan Tuman Tibbiyot Birlashmasi",
+    "district": "Namangan tumani",
+    "salary": "2 000 000 so'mdan boshlab",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Тургунов Садриддин Умаралиевич",
+    "hr_phone": "+998 50 585 69 70",
+    "date": "30.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "155323": {
+   "msg_id": 1283,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 HUNARMAND-USTA\n\n🏢 \"yangiqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 60-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Yangiqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 1 300 000 dan 1 350 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: TULABOYEVA SHIRMONOY G'ULOMJONOVNA\n+998976108889\n\n🗓 E'lon sanasi: 30.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 14,
+     "type": "bold"
+    },
+    {
+     "offset": 433,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 481,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 514,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 155323,
+    "url": "https://osonish.uz/vacancies/155323",
+    "kasb": "Hunarmand-usta",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "",
+    "gender": "Erkak",
+    "address": "Namangan viloyati Yangiqo'rg'on tumani",
+    "title": "Hunarmand-usta",
+    "org": "\"yangiqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 60-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Yangiqo'rg'on tumani",
+    "salary": "1 300 000 dan 1 350 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "TULABOYEVA SHIRMONOY G'ULOMJONOVNA",
+    "hr_phone": "+998 97 610 88 89",
+    "date": "30.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "155331": {
+   "msg_id": 1284,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 XIZMAT XONALARI FARROSHI\n\n🏢 \"yangiqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 60-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, Yangiqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: O'rta-maxsus\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 1 000 000 dan 1 350 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: Kelishiladi\n\n📞 Bog'lanish: TULABOYEVA SHIRMONOY G'ULOMJONOVNA\n+998976108889\n\n🗓 E'lon sanasi: 30.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 24,
+     "type": "bold"
+    },
+    {
+     "offset": 444,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 492,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 525,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 155331,
+    "url": "https://osonish.uz/vacancies/155331",
+    "kasb": "Xizmat xonalari farroshi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "",
+    "education": "O'rta-maxsus",
+    "gender": "Ayol",
+    "address": "Namangan viloyati Yangiqo'rg'on tumani",
+    "title": "Xizmat xonalari farroshi",
+    "org": "\"yangiqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 60-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "Yangiqo'rg'on tumani",
+    "salary": "1 000 000 dan 1 350 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "TULABOYEVA SHIRMONOY G'ULOMJONOVNA",
+    "hr_phone": "+998 97 610 88 89",
+    "date": "30.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "155371": {
+   "msg_id": 1285,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 MUSIQA FANIDAN MAKTAB O'QITUVCHISI\n\n🏢 \"to'raqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 41-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi\n\n📍 Namangan viloyati, To'raqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 3 000 000 dan 3 500 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 6 kun ish, 1 kun dam, 08:00–17:00\n\n📞 Bog'lanish: СОЛИЕВА МАЪСУДА АБДУҒОФУРОВНА\n+998931484240\n\n🗓 E'lon sanasi: 30.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 34,
+     "type": "bold"
+    },
+    {
+     "offset": 480,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 528,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 561,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 155371,
+    "url": "https://osonish.uz/vacancies/155371",
+    "kasb": "Musiqa fanidan maktab o'qituvchisi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "6/1, 08:00 - 17:00",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "Катта қурама мфй",
+    "title": "Musiqa fanidan maktab o'qituvchisi",
+    "org": "\"to'raqo'rg'on Tuman Maktabgacha Va Maktab Ta'limi Bo'limiga Qarashli 41-Sonli Umumiy O'rta Ta'lim Maktabi\" Davlat Muassasasi",
+    "district": "To'raqo'rg'on tumani",
+    "salary": "3 000 000 dan 3 500 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Солиева Маъсуда Абдуғофуровна",
+    "hr_phone": "+998 93 148 42 40",
+    "date": "30.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "155375": {
+   "msg_id": 1286,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 MAKTABGACHA TA'LIMDA TARBIYACHI YORDAMCHISI\n\n🏢 \"to'raqo'rg'on Tuman 29-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi\n\n📍 Namangan viloyati, To'raqo'rg'on tumani\n\n👥 Bo'sh o'rinlar: 1 ta\n\n🎓 Ma'lumot: O'rta-maxsus\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 1 800 000 dan 2 000 000 so'mgacha\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam, 08:00–17:00\n\n📞 Bog'lanish: MUXAYYO ALIYEVA TO'XTANAZAROVNA\n+998991883174\n\n🗓 E'lon sanasi: 30.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 43,
+     "type": "bold"
+    },
+    {
+     "offset": 452,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 500,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 533,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 155375,
+    "url": "https://osonish.uz/vacancies/155375",
+    "kasb": "Maktabgacha ta'limda tarbiyachi yordamchisi",
+    "slots": 1,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2, 08:00 - 17:00",
+    "education": "O'rta-maxsus",
+    "gender": "Ayol",
+    "address": "Наманганская область, Туракурганский район, населённый пункт Шахидан",
+    "title": "Maktabgacha ta'limda tarbiyachi yordamchisi",
+    "org": "\"to'raqo'rg'on Tuman 29-Sonli Davlat Maktabgacha Ta'lim Tashkiloti\" Davlat Muassasasi",
+    "district": "To'raqo'rg'on tumani",
+    "salary": "1 800 000 dan 2 000 000 so'mgacha",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "MUXAYYO ALIYEVA TO'XTANAZAROVNA",
+    "hr_phone": "+998 99 188 31 74",
+    "date": "30.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
+  },
+  "155381": {
+   "msg_id": 1287,
+   "status": "pending",
+   "variant": 0,
+   "caption": "🎓 АКУШЕР-ГИНЕКОЛОГ\n\n🏢 Namangan Tuman Tibbiyot Birlashmasi\n\n📍 Namangan tumani\n\n👥 Bo'sh o'rinlar: 2 ta\n\n🎓 Ma'lumot: Ahamiyatsiz\n\n⏳ Tajriba: Talab etilmaydi\n\n💰 Maosh: 2 500 000 so'mdan boshlab\n\n📋 Ish turi: doimiy (shtat asosida)\n\n🕗 Ish tartibi: haftasiga 5 kun ish, 2 kun dam, 08:00–16:00\n\n📞 Bog'lanish: ТУРГУНОВ САДРИДДИН УМАРАЛИЕВИЧ\n+998505856970\n\n🗓 E'lon sanasi: 30.12.2026\n\n\n🔗 BIZNI KUZATISHDA DAVOM ETING:\n👉 https://t.me/karyerauznamangan",
+   "entities": [
+    {
+     "offset": 3,
+     "length": 16,
+     "type": "bold"
+    },
+    {
+     "offset": 341,
+     "length": 13,
+     "type": "phone_number"
+    },
+    {
+     "offset": 389,
+     "length": 29,
+     "type": "bold"
+    },
+    {
+     "offset": 422,
+     "length": 30,
+     "type": "url"
+    }
+   ],
+   "v": {
+    "id": 155381,
+    "url": "https://osonish.uz/vacancies/155381",
+    "kasb": "Umumiy amaliyot shifokori",
+    "slots": 2,
+    "experience": "Talab etilmaydi",
+    "pay_form": "Oylik",
+    "employment": "Doimiy (shtat asosida)",
+    "mode": "Odatiy (ish joyida)",
+    "schedule": "5/2, 08:00 - 16:00",
+    "education": "",
+    "gender": "Ahamiyatsiz",
+    "address": "Наманганский район, городской посёлок Ташбулак, махаллинский сход граждан Катта Тошбулок",
+    "title": "Акушер-гинеколог",
+    "org": "Namangan Tuman Tibbiyot Birlashmasi",
+    "district": "Namangan tumani",
+    "salary": "2 500 000 so'mdan boshlab",
+    "phones": [],
+    "contact_name": "",
+    "hr_name": "Тургунов Садриддин Умаралиевич",
+    "hr_phone": "+998 50 585 69 70",
+    "date": "30.12.2026",
+    "region_key": "namangan",
+    "region": "Namangan viloyati",
+    "is_region": true
+   }
   }
  },
  "awaiting": {
@@ -19498,11 +19876,11 @@
   "namangan"
  ],
  "stats": {
-  "time": "30.12.2026 11:21",
-  "scanned": 0,
-  "sent": 0,
+  "time": "30.12.2026 11:27",
+  "scanned": 58,
+  "sent": 7,
   "errors": 0,
-  "total_sent": 362
+  "total_sent": 369
  },
  "fails": {},
  "retry": {},
